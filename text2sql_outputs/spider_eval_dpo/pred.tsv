@@ -1,0 +1,1034 @@
+SELECT count(*) FROM singer	concert_singer
+SELECT count(*) FROM singer	concert_singer
+SELECT Name , Country , Age FROM singer ORDER BY Age ASC	concert_singer
+SELECT Name , Country , Age FROM singer ORDER BY Age DESC	concert_singer
+SELECT avg(Age) , min(Ages), max( Age) FROM singer WHERE Country = "France"	concert_singer
+SELECT avg(Age) , min(Ages1998) , max(AGES) FROM singer WHERE Country = "France"	concert_singer
+SELECT Song_Name , Song_release_year FROM singer WHERE Age = (SELECT min(Age) FROM singer	concert_singer
+SELECT Song_Name , Song_release_year FROM singer WHERE Age = (SELECT min(Age) FROM singer	concert_singer
+SELECT Country FROM singer WHERE Age > 20	concert_singer
+SELECT Country FROM singer WHERE Age > 20	concert_singer
+SELECT Country , count(*) FROM singer	concert_singer
+SELECT Country , count(*) FROM singer GROUP BY Country	concert_singer
+SELECT Song_Name FROM singer WHERE Age > (SELECT avg(Age) FROM singer)	concert_singer
+SELECT Song_Name FROM singer WHERE Age > (SELECT avg(Age) FROM singer)	concert_singer
+SELECT Location , Name FROM stadium WHERE Capacity > 5000 AND 10000	concert_singer
+SELECT LOCATION , Name FROM stadium WHERE Capacity > 5000	concert_singer
+SELECT max(capacity) , avg(capatism) FROM stadium	concert_singer
+SELECT Capacity , max(Capacity) FROM stadium	concert_singer
+SELECT Name , Capacity FROM stadium ORDER BY AVG(T1.Capacity) LIMIT 1	concert_singer
+SELECT Name , Capacity FROM stadium ORDER BY AVG(T1.Capacity) DESC LIMIT 1	concert_singer
+SELECT count(*) FROM concert WHERE YEAR = 2014 OR YEAR = 2015	concert_singer
+SELECT count(*) FROM concert WHERE YEAR = 2014 OR YEAR = 2015	concert_singer
+SELECT name , count(*) FROM stadium	concert_singer
+SELECT Stadium_ID , count(*) FROM stadium	concert_singer
+SELECT Name , Capacity FROM stadium WHERE Year = 2014 ORDER BY count(*) DESC LIMIT 1	concert_singer
+SELECT Name , Capacity FROM stadium WHERE Year > 2013 ORDER BY Capacité DESC LIMIT 1	concert_singer
+SELECT Year FROM concert ORDER BY count(*) DESC LIMIT 1	concert_singer
+SELECT Year FROM concert ORDER BY Year DESC LIMIT 1	concert_singer
+SELECT Name FROM stadium WHERE Stadium_ID NOT IN (SELECT stadium_ID FROM concert)	concert_singer
+SELECT Name FROM stadium WHERE Stadium_ID NOT IN (SELECT stadium_ID FROM concert)	concert_singer
+SELECT Country FROM singer WHERE Age > 40 AND Age  30	concert_singer
+SELECT Name FROM stadium WHERE Stadium_ID NOT IN (SELECT stadium_ID FROM concert)	concert_singer
+SELECT Name FROM stadium WHERE Stadium_ID NOT IN (SELECT stadium_ID FROM concert)	concert_singer
+SELECT concert_name , Theme FROM concert GROUP BY concert_Name	concert_singer
+SELECT concert_name , Theme , count(*) FROM concert	concert_singer
+SELECT Name , count(*) FROM singer GROUP BY Name	concert_singer
+SELECT Name , count(*) FROM singer_in_concert GROUP BY Name	concert_singer
+SELECT Name FROM concert WHERE Year = 2014	concert_singer
+SELECT Name FROM singer WHERE YEAR = 2014	concert_singer
+SELECT Name , Country FROM singer WHERE Song_Name = "Hey"	concert_singer
+SELECT Name , Country FROM singer WHERE Song_Name LIKE "%Hey%"	concert_singer
+SELECT T1.Name , T1.Location FROM stadium AS T1 JOIN concert AS T2 ON T1.Stadium_ID = T2.Staţii_ID WHERE T2.Year = 2015	concert_singer
+SELECT Name , LOCATION FROM stadium WHERE YEAR = 2014 AND YEAR = 2015	concert_singer
+SELECT count(*) FROM concert WHERE capacity = (SELECT max(capacity) FROM stadium)	concert_singer
+SELECT count(*) FROM concert WHERE capacity = (SELECT max(capacity) FROM stadium)	concert_singer
+SELECT count(*) FROM Pets WHERE weight > 10	pets_1
+SELECT count(*) FROM Pets WHERE weight > 10	pets_1
+SELECT Weight FROM Pets WHERE PetType = "PetType";	pets_1
+SELECT Weight FROM Pets WHERE PetType = "PetType"	pets_1
+SELECT max(weight) , PetType FROM Pets	pets_1
+SELECT max(weight) , PetType FROM Pets	pets_1
+SELECT count(*) FROM Student WHERE age > 20	pets_1
+SELECT count(*) FROM Student WHERE age > 20	pets_1
+SELECT count(*) FROM Student WHERE Sex = "F"	pets_1
+SELECT count(*) FROM Student WHERE Sex = "Female"	pets_1
+SELECT count(DISTINCT PetType) FROM Pets	pets_1
+SELECT count(DISTINCT PetType) FROM Pets	pets_1
+SELECT Fname FROM Student WHERE Pettype = "Cat" OR PetType = "Dog"	pets_1
+SELECT Fname FROM Student WHERE Pettype = "Cat" OR PetType = "Dog"	pets_1
+SELECT Fname FROM Student WHERE Pettype = "Cat" AND PetType = "Dog"	pets_1
+SELECT Fname FROM Student WHERE Pettype = "Cats" AND PetType = "Dogs"	pets_1
+SELECT major , age FROM Student WHERE StuID NOT IN (SELECT StuName FROM Has_Pet)	pets_1
+SELECT major , age FROM Student WHERE StuID NOT IN (SELECT StuName FROM Has_Pet)	pets_1
+SELECT StuID FROM Student WHERE Stuid NOT IN (SELECT Student FROM Has_Pet)	pets_1
+SELECT StuID FROM Has_Pet WHERE PetType = "Cats"	pets_1
+SELECT Fname , Age FROM Student WHERE StuID NOT IN (SELECT T1.StuID FROM Has_Pet AS T1 JOIN Student AS T2 ON T1.StuID = T2.StuID WHER timpului = "Dog" AND T1.PetalType = "Cat")	pets_1
+SELECT Fname FROM Student WHERE LName = "Dog" AND Sex = "Cat"	pets_1
+SELECT PetType , Weight FROM Pets WHERE PetType = "PetType"	pets_1
+SELECT PetType , Weight FROM Pets WHERE PetType = "PetType"	pets_1
+SELECT PetID , Weight FROM Pets WHERE pet_age > 1	pets_1
+SELECT PetID , Weight FROM Pets WHERE pet_age > 1	pets_1
+SELECT PetType , max(PetType) FROM Pets	pets_1
+SELECT PetType , max(PetType) FROM Pets	pets_1
+SELECT PetType , avg(weight) FROM Pets GROUP BY PetType	pets_1
+SELECT PetType , avg(weight) FROM Pets	pets_1
+SELECT T1.Fname , T1.Age FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.PeetID	pets_1
+SELECT DISTINCT Fname , Age FROM Student WHERE Has_Pet = " pets"	pets_1
+SELECT StuID FROM Has_Pet WHERE LName = ‘Smith’	pets_1
+SELECT StuID FROM Has_Pet WHERE LName = "Smith"	pets_1
+SELECT count(*) , StuID FROM Has_Pet WHERE StuName = "Professor"	pets_1
+SELECT StuID FROM Has_Pet GROUP BY StuInnen	pets_1
+SELECT Fname , Sex FROM Student GROUP BY Fname HAVING count(*) > 1	pets_1
+SELECT T1.Fname , T1.Sex FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID GROUP BY T2.StuID HAVING count(*) > 1	pets_1
+SELECT LName FROM Student WHERE Age = 3	pets_1
+SELECT LName FROM Student WHERE Age = 3	pets_1
+SELECT avg(Age) FROM Student WHERE StuID NOT IN (SELECT Student FROM Has_Pet)	pets_1
+SELECT avg(Age) FROM Student WHERE StuID NOT IN (SELECT Student FROM Has_Pet)	pets_1
+SELECT count(*) FROM continents	car_1
+SELECT count(*) FROM continents	car_1
+SELECT CountryName , count(*) FROM continents GROUP BY CountryName	car_1
+SELECT T1.Continent , T1.CountryName , count(*) FROM continents AS T1 JOIN countries AS T2 ON T3.Continent = T2.Continent	car_1
+SELECT count(*) FROM countries	car_1
+SELECT count(*) FROM countries	car_1
+SELECT FullName , Maker , count(*) FROM car_makers GROUP BY Maker	car_1
+SELECT FullName , Maker , count(*) FROM car_makers GROUP BY Maker	car_1
+SELECT Model FROM car_names ORDER BY Horsepower LIMIT 1	car_1
+SELECT Model FROM car_names ORDER BY Horsepower LIMIT 1	car_1
+SELECT Model FROM car_names WHERE Weight  (SELECT avg(Weight) FROM cars_data)	car_1
+SELECT Model FROM car_names WHERE Weight  (SELECT avg(Weight) FROM cars_data)	car_1
+SELECT Maker FROM car_makers WHERE YEAR = 1970	car_1
+SELECT count(DISTINCT Maker) FROM car_makers WHERE YEAR = 1970	car_1
+SELECT Make , ProductionTime FROM car_names ORDER BY Year LIMIT 1	car_1
+SELECT Maker , YEAR FROM car_makers WHERE Maker = "Carr" ORDER BY YEAR DESC LIMIT 1	car_1
+SELECT DISTINCT Model FROM car_names WHERE Make > 1980	car_1
+SELECT DISTINCT Model FROM car_names WHERE Make > 1980	car_1
+SELECT T1.Continent , count(*) FROM continents AS T1 JOIN car_makers AS T2 ON T1.ContId = T2.Continent	car_1
+SELECT continents , count(*) FROM continents GROUP BY continents	car_1
+SELECT CountryName FROM countries ORDER BY CountryName DESC LIMIT 1	car_1
+SELECT CountryName FROM countries ORDER BY CountryName DESC LIMIT 1	car_1
+SELECT count(*) , FullName FROM car_makers GROUP BY Maker	car_1
+SELECT count(*) , Maker FROM car_makers GROUP BY Maker	car_1
+SELECT Accelerator FROM car_names WHERE Make = "Amc Hornet sportabout (sw)"	car_1
+SELECT count(*) FROM car_names WHERE Make = "Amc Hornet sportabout (sw)"	car_1
+SELECT count(*) FROM car_makers WHERE Country = "France"	car_1
+SELECT count(*) FROM car_makers WHERE Country = "France"	car_1
+SELECT count(*) FROM car_makers WHERE Country = "United States"	car_1
+SELECT count(*) FROM car_names WHERE Country = "United States"	car_1
+SELECT avg(MPG) FROM cars_data WHERE Cylinders = 4	car_1
+SELECT avg(MPG) FROM cars_data WHERE Cylinders = 4	car_1
+SELECT Weight FROM cars_data WHERE Cylinders = 8 AND YEAR = 1974	car_1
+SELECT Min(Weight) FROM cars_data WHERE Cylinders LIKE "%1974%"	car_1
+SELECT Maker , Model FROM car_makers	car_1
+SELECT Maker , Model FROM car_makers	car_1
+SELECT CountryName , CountryName FROM countries GROUP BY CountryId HAVING count(*) >= 1	car_1
+SELECT CountryName , CountryId FROM countries GROUP BY CountryName HAVING count(*) >= 1	car_1
+SELECT count(*) FROM cars_data WHERE Horsepower > 150	car_1
+SELECT count(*) FROM cars_data WHERE Horsepower > 150	car_1
+SELECT avg(Weight) FROM cars_data GROUP BY Weight	car_1
+SELECT avg(weight) , YEAR FROM cars_data	car_1
+SELECT CountryName FROM countries WHERE CountryName = "Europe" HAVING count(*) >= 3	car_1
+SELECT CountryName FROM countries WHERE CountryName = "Europe" GROUP BY CountryName HAVING count(*) >= 3	car_1
+SELECT max(Horsepower) , Make FROM cars_data WHERE Cylinders = 3	car_1
+SELECT max(Horsepower) FROM cars_data WHERE Cylinders = 3	car_1
+SELECT T1.Model FROM model_list AS T1 JOIN car_names AS T2 ON T1.model = T2.Model WHERE T2.MPG = (SELECT max(MPG) FROM car_titles)	car_1
+SELECT Model FROM car_names ORDER BY MPG LIMIT 1	car_1
+SELECT avg(Horsepower) FROM cars_data WHERE Horsepower > 1980	car_1
+SELECT avg(Horsepower) FROM cars_data WHERE Make > 1980	car_1
+SELECT avg(Edispl) FROM cars_data WHERE Model = "Volvo"	car_1
+SELECT avg(Edispl) FROM cars_data WHERE Model = "Volvo"	car_1
+SELECT max(MPG) , Cylinders FROM cars_data GROUP BY CylindERS	car_1
+SELECT max(MPG) , Cylinders FROM cars_data	car_1
+SELECT Model FROM car_names GROUP BY Model ORDER BY count(*) DESC LIMIT 1	car_1
+SELECT Model FROM model_list GROUP BY Model ORDER BY count(*) DESC LIMIT 1	car_1
+SELECT count(*) FROM cars_data WHERE Cylinders > 4	car_1
+SELECT count(*) FROM cars_data WHERE Cylinders > 4	car_1
+SELECT count(*) FROM car_names WHERE Continent = 1980	car_1
+SELECT count(*) FROM car_makers WHERE Continent = 1980	car_1
+SELECT count(*) FROM car_makers WHERE FullName = "American Motor Company"	car_1
+SELECT count(*) FROM car_names WHERE Maker = "American Motor Company"	car_1
+SELECT FullName , Maker FROM car_makers GROUP BY Maker HAVING count(*) > 3	car_1
+SELECT T1.MakeName , T1.Id FROM car_makers AS T1 JOIN model_list AS T2 ON T1.ModelId = T2.MakeId HAVING count(*) > 3	car_1
+SELECT Model FROM car_names WHERE FullName = "General Motors" OR Weight > 3500	car_1
+SELECT DISTINCT Model FROM car_names WHERE Maker = "General Motors" OR Weight > 3500	car_1
+SELECT count(*) FROM car_names WHERE Weight  3000 AND Weight > 4000	car_1
+SELECT DISTINCT YEAR FROM car_names WHERE Weight  4000 AND Weight > 3000	car_1
+SELECT Horsepower FROM cars_data ORDER BY Horsepower DESC LIMIT 1	car_1
+SELECT Horsepower FROM cars_data ORDER BY Acceleration DESC LIMIT 1	car_1
+SELECT count(*) FROM car_names WHERE Model = "Volvo" ORDER BY Acceleration LIMIT 1	car_1
+SELECT count(*) FROM cars_data WHERE Model = "Volvo" ORDER BY Acceleration LIMIT 1	car_1
+SELECT count(*) FROM cars_data WHERE Acceleration > (SELECT max(Horsepower) FROM car_names)	car_1
+SELECT count(*) FROM cars_data WHERE Acceleration > (SELECT max(Horsepower) FROM vehicles_data)	car_1
+SELECT count(*) FROM countries WHERE CountryName > 2	car_1
+SELECT count(*) FROM countries WHERE CountryName > 2	car_1
+SELECT count(*) FROM cars_data WHERE Cylinders > 6	car_1
+SELECT count(*) FROM cars_data WHERE Cylinders > 6	car_1
+SELECT Cylinders FROM cars_data WHERE Model = 4 ORDER BY Horsepower DESC LIMIT 1	car_1
+SELECT Cylinders FROM cars_data WHERE Model = "4" AND Horsepower >= 4	car_1
+SELECT T2.MakeId , T1.MakeName FROM car_names AS T1 JOIN cars_data AS T2 ON T1.Id = T2.Id WHERE T1.Horsepower >= 3	car_1
+SELECT T1.Makeid , T1.Model FROM car_names AS T1 JOIN cars_data AS T2 ON T1.Id = T2.Id WHERE T2. Cylinders  4	car_1
+SELECT max(MPG) FROM cars_data WHERE Cylinders > 8 OR Made > 1980	car_1
+SELECT max(MPG) FROM cars_data WHERE Cylinders > 8 OR Made > 1980	car_1
+SELECT Model FROM car_names WHERE Weight > 3500 AND Maker = "Ford Motor Company"	car_1
+SELECT DISTINCT Model FROM car_names WHERE Weight > 3500 AND Maker = "Ford Motor Company"	car_1
+SELECT CountryName FROM countries WHERE CountryId NOT IN (SELECT Countries FROM car_makers)	car_1
+SELECT CountryName FROM countries WHERE CountryId NOT IN (SELECT Countries FROM car_makers)	car_1
+SELECT T1.Id , T1. Maker FROM car_makers AS T1 JOIN model_list AS T2 ON T1.MakeId = T2.MakeID WHERE T2.Model >= 3	car_1
+SELECT T1.Id , T1.MakeId FROM car_makers AS T1 JOIN model_list AS T2 ON T1.Model = T2.Id WHERE T2.Model >= 3	car_1
+SELECT CountryName , CountryName FROM car_makers WHERE CountryName = "fiat"	car_1
+SELECT CountryName , CountryName FROM car_makers WHERE Maker > 3	car_1
+SELECT Country FROM airlines WHERE Airline = "JetBlue Airways"	flight_2
+SELECT Country FROM airlines WHERE Airline = "Jetblue Airways"	flight_2
+SELECT Abbreviation FROM airlines WHERE Airline = "JetBlue Airways"	flight_2
+SELECT Abbreviation FROM airlines WHERE Airline = "Jetblue Airways"	flight_2
+SELECT Airline , Abbreviation FROM airlines WHERE Country = "USA"	flight_2
+SELECT Airline , Abbreviation FROM airlines WHERE Country = "USA"	flight_2
+SELECT AirportCode , AirportName FROM airports WHERE City = "Anthony"	flight_2
+SELECT AirportCode , AirportName FROM airports WHERE City = "Anthony"	flight_2
+SELECT count(*) FROM airlines	flight_2
+SELECT count(*) FROM airlines	flight_2
+SELECT count(*) FROM airports	flight_2
+SELECT count(*) FROM airports	flight_2
+SELECT count(*) FROM flights	flight_2
+SELECT count(*) FROM flights	flight_2
+SELECT Airline FROM airlines WHERE Abbreviation = "UAL"	flight_2
+SELECT Airline FROM airlines WHERE Abbreviation = "UAL"	flight_2
+SELECT count(*) FROM airlines WHERE Country = "USA"	flight_2
+SELECT count(*) FROM airlines WHERE Country = "USA"	flight_2
+SELECT City , Country FROM airports WHERE AirportName = "Alton"	flight_2
+SELECT City , Country FROM airports WHERE AirportName = "Alton"	flight_2
+SELECT AirportName FROM airports WHERE AirportName = "AKO"	flight_2
+SELECT AirportName FROM airports WHERE AirportCode = "AKO"	flight_2
+SELECT AirportName FROM airports WHERE City = "Aberdeen"	flight_2
+SELECT AirportName FROM airports WHERE City = "Aberdeen"	flight_2
+SELECT count(*) FROM flights WHERE FlightNo = "APG"	flight_2
+SELECT count(*) FROM flights WHERE FlightNo = "APG"	flight_2
+SELECT count(*) FROM flights WHERE destination = "ATO"	flight_2
+SELECT count(*) FROM flights WHERE Abbreviation = "ATO"	flight_2
+SELECT count(*) FROM flights WHERE AirportName = "City Aberdeen"	flight_2
+SELECT count(*) FROM flights WHERE Country = "Aberdeen"	flight_2
+SELECT count(*) FROM flights WHERE city = "Aberdeen"	flight_2
+SELECT count(*) FROM flights WHERE Country = "Aberdeen"	flight_2
+SELECT count(*) FROM flights WHERE city = 'Aberdeen' AND destination = "Ashley"	flight_2
+SELECT count(*) FROM flights WHERE Country = "Aberdeen" AND FlightNo = "Alexander"	flight_2
+SELECT count(*) FROM flights WHERE Airline = "JetBlue Airways"	flight_2
+SELECT count(*) FROM flights WHERE Airline = "Jetblue Airways"	flight_2
+SELECT count(*) FROM airports WHERE AirportName = "ASY"	flight_2
+SELECT count(*) FROM flights WHERE sourceAirport = "ASY Airport"	flight_2
+SELECT count(*) FROM airports WHERE AirportName = 'AHD'	flight_2
+SELECT count(*) FROM flights WHERE sourceAirport = "AHD Airport"	flight_2
+SELECT count(*) FROM airports WHERE city = 'Aberdeen'	flight_2
+SELECT count(*) FROM flights WHERE Country = "Aberdeen"	flight_2
+SELECT city FROM airports ORDER BY count(*) DESC LIMIT 1	flight_2
+SELECT city FROM airports ORDER BY count(*) DESC LIMIT 1	flight_2
+SELECT city FROM airports ORDER BY count(*) DESC LIMIT 1	flight_2
+SELECT city FROM airports ORDER BY sourceAirport DESC LIMIT 1	flight_2
+SELECT AirportCode FROM airports ORDER BY count(*) DESC LIMIT 1	flight_2
+SELECT AirportCode FROM airports ORDER BY count(*) DESC LIMIT 1	flight_2
+SELECT AirportCode FROM airports ORDER BY count(*) LIMIT 1	flight_2
+SELECT AirportCode FROM airports ORDER BY FlightNo LIMIT 1	flight_2
+SELECT Airline FROM flights ORDER BY count(*) DESC LIMIT 1	flight_2
+SELECT Airline FROM flights GROUP BY Airline ORDER BY count(*) DESC LIMIT 1	flight_2
+SELECT Abbreviation , Country FROM airlines ORDER BY count(*) LIMIT 1	flight_2
+SELECT T1.Abbreviation , T1.Country FROM airlines AS T1 JOIN airports AS T2 ON T1.Airlinie = T2.Airlinie WHERE T2.Country = "Airilne" AND T2.country = "America"	flight_2
+SELECT Airline FROM airlines WHERE FlightNo LIKE "%AHD%"	flight_2
+SELECT Airline FROM flights WHERE SourceAirport = "AHD"	flight_2
+SELECT Airline FROM flights WHERE AirportName = "AHD"	flight_2
+SELECT Airline FROM flights WHERE SourceAirport = "AHD"	flight_2
+SELECT Airline FROM airports WHERE AirportName = "APG" AND AirportCode = "CVO"	flight_2
+SELECT Airline FROM airports WHERE AirportName = "APG" AND Airportname = "CVO"	flight_2
+SELECT Airline FROM airlines WHERE SourceAirport = "CVO" AND AirportName = "APG"	flight_2
+SELECT Airline FROM airlines WHERE AirportName = "CVO" AND AirportCode = "APG"	flight_2
+SELECT Airline FROM flights GROUP BY Airline HAVING count(*) >= 10	flight_2
+SELECT Airline FROM airlines HAVING count(*) >= 10	flight_2
+SELECT Airline FROM airlines WHERE FlightNo  200	flight_2
+SELECT Airline FROM flights WHERE FlightNo  200	flight_2
+SELECT FlightNo FROM flights WHERE Airline = "United Airlines"	flight_2
+SELECT FlightNo FROM flights WHERE Airline = "United Airlines"	flight_2
+SELECT FlightNo FROM flights WHERE SourceAirport = "APG"	flight_2
+SELECT FlightNo FROM flights WHERE AirportName = "APG"	flight_2
+SELECT FlightNo FROM flights WHERE AirportName = "APG"	flight_2
+SELECT FlightNo FROM flights WHERE DestAirport = "APG"	flight_2
+SELECT FlightNo FROM flights WHERE City = "Aberdeen"	flight_2
+SELECT FlightNo FROM flights WHERE Country = "Aberdeen"	flight_2
+SELECT FlightNo FROM flights WHERE City = "Aberdeen"	flight_2
+SELECT FlightNo FROM flights WHERE Country = "Aberdeen"	flight_2
+SELECT count(*) FROM flights WHERE city = "Aberdeen" OR country = "Abilene"	flight_2
+SELECT count(*) FROM flights WHERE Country = "Aberdeen" OR Country ="Abilene"	flight_2
+SELECT AirportName FROM airports WHERE AirportCode NOT IN (SELECT FlughafenCode FROM flights)	flight_2
+SELECT AirportName FROM airports WHERE AirportName NOT IN (SELECT FlughafenCode FROM flights)	flight_2
+SELECT count(*) FROM employee	employee_hire_evaluation
+SELECT count(*) FROM employee	employee_hire_evaluation
+SELECT Name FROM employee ORDER BY Age ASC	employee_hire_evaluation
+SELECT Name FROM employee ORDER BY Age ASC	employee_hire_evaluation
+SELECT city , count(*) FROM employee GROUP BY city	employee_hire_evaluation
+SELECT city , count(*) FROM employee GROUP BY city	employee_hire_evaluation
+SELECT City FROM employee GROUP BY City HAVING count(*) > 1	employee_hire_evaluation
+SELECT City FROM employee GROUP BY City HAVING count(*) > 1	employee_hire_evaluation
+SELECT Location , count(*) FROM shop	employee_hire_evaluation
+SELECT Location , count(*) FROM shop	employee_hire_evaluation
+SELECT Manager_name , District FROM shop ORDER BY Number_products DESC LIMIT 1	employee_hire_evaluation
+SELECT Manager_name , District FROM shop ORDER BY Number_products DESC LIMIT 1	employee_hire_evaluation
+SELECT min(Number_products) , max(NUMBER_produkts) FROM shop	employee_hire_evaluation
+SELECT min(Number_products) , max(NUMBER_produkts) FROM shop	employee_hire_evaluation
+SELECT Name , Location , District FROM shop ORDER BY Number_products DESC	employee_hire_evaluation
+SELECT Name , Location , District FROM shop ORDER BY Number_products DESC	employee_hire_evaluation
+SELECT Name FROM shop WHERE Number_products > (SELECT avg(Number_produkts) FROM shop)	employee_hire_evaluation
+SELECT Name FROM shop WHERE Number_products > average	employee_hire_evaluation
+SELECT Name FROM employee ORDER BY Year_awarded DESC LIMIT 1	employee_hire_evaluation
+SELECT Name FROM evaluation ORDER BY Year_awarded DESC LIMIT 1	employee_hire_evaluation
+SELECT Name FROM employee ORDER BY Bonus LIMIT 1	employee_hire_evaluation
+SELECT Name FROM employee ORDER BY Bonus LIMIT 1	employee_hire_evaluation
+SELECT Name FROM employee WHERE Employee_ID NOT IN („Employee_ID")	employee_hire_evaluation
+SELECT Name FROM employee WHERE Employee_ID NOT IN (SELECT Employee_ID FROM evaluation)	employee_hire_evaluation
+SELECT Name FROM shop ORDER BY Number_products DESC LIMIT 1	employee_hire_evaluation
+SELECT Name FROM shop ORDER BY Number_products DESC LIMIT 1	employee_hire_evaluation
+SELECT Name FROM shop WHEREShop_ID NOT IN (SELECT Shop_ID FROM hiring)	employee_hire_evaluation
+SELECT Name FROM shop WHERE Manager_name = "Manager_name"	employee_hire_evaluation
+SELECT count(*) , Name FROM hiring GROUP BY Name	employee_hire_evaluation
+SELECT count(*) , Manager_name FROM shop	employee_hire_evaluation
+SELECT sum(Bonus) FROM evaluation	employee_hire_evaluation
+SELECT sum(Bonus) FROM evaluation	employee_hire_evaluation
+SELECT count(*) FROM hiring	employee_hire_evaluation
+SELECT count(*) FROM hiring	employee_hire_evaluation
+SELECT District FROM shop WHERE Number_products  3000 AND Number_produkts > 10000	employee_hire_evaluation
+SELECT District FROM shop WHERE Number_products  3000 AND Number_produkts > 10000	employee_hire_evaluation
+SELECT count(DISTINCT LOCATION) FROM shop	employee_hire_evaluation
+SELECT count(DISTINCT Location) FROM shop	employee_hire_evaluation
+SELECT count(*) FROM Documents	cre_Doc_Template_Mgt
+SELECT count(*) FROM Documents	cre_Doc_Template_Mgt
+SELECT Document_ID , document_name , Document_Description FROM Documents	cre_Doc_Template_Mgt
+SELECT Document_ID , document_Name , Document_Description FROM Documents	cre_Doc_Template_Mgt
+SELECT Document_Name , Template_ID FROM Documents WHERE Document_Description = "w"	cre_Doc_Template_Mgt
+SELECT Document_Name , Template_ID FROM Documents WHERE Document_Description LIKE "%W%"	cre_Doc_Template_Mgt
+SELECT document_id , Template_ID , Document_Description FROM Documents WHERE Document_Name = "Robbin CV"	cre_Doc_Template_Mgt
+SELECT document_id , Template_ID , Document_Description FROM Documents WHERE Document_Name = "Robbin CV"	cre_Doc_Template_Mgt
+SELECT count(DISTINCT Template_ID) FROM Documents	cre_Doc_Template_Mgt
+SELECT count(DISTINCT Template_ID) FROM Documents	cre_Doc_Template_Mgt
+SELECT count(*) FROM Documents WHERE Template_Type_Code = "PPT"	cre_Doc_Template_Mgt
+SELECT count(*) FROM Documents WHERE Template_Type_Code = "PPT"	cre_Doc_Template_Mgt
+SELECT Template_ID , count(*) FROM Documents	cre_Doc_Template_Mgt
+SELECT Template_ID , count(*) FROM Documents	cre_Doc_Template_Mgt
+SELECT Template_ID , Template_Type_Code FROM Templates GROUP BY Template_Immobilied ORDER BY count(*) DESC LIMIT 1	cre_Doc_Template_Mgt
+SELECT Template_ID , Template_Type_Code FROM Templates ORDER BY count(*) DESC LIMIT 1	cre_Doc_Template_Mgt
+SELECT Template_ID FROM Templates HAVING count(*) > 1	cre_Doc_Template_Mgt
+SELECT Template_ID FROM Templates GROUP BY Template_id HAVING count(*) > 1	cre_Doc_Template_Mgt
+SELECT Template_ID FROM Templates	cre_Doc_Template_Mgt
+SELECT Template_ID FROM Templates WHERE Template_ ID FROM Documents	cre_Doc_Template_Mgt
+SELECT count(*) FROM Templates	cre_Doc_Template_Mgt
+SELECT count(*) FROM Templates	cre_Doc_Template_Mgt
+SELECT Template_ID , Version_Number , Template_Type_Code FROM Templates	cre_Doc_Template_Mgt
+SELECT Template_ID , Version_Number , Template_Type_Code FROM Templates	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Templates	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Templates	cre_Doc_Template_Mgt
+SELECT Template_ID FROM Templates WHERE Template_Type_Code = "PP" OR Template_type_code = "PPT"	cre_Doc_Template_Mgt
+SELECT Template_ID FROM Templates WHERE Template_type_code = "PP" OR Template_Type_Code = "PPT"	cre_Doc_Template_Mgt
+SELECT count(*) FROM Templates WHERE Template_Type_Code = "CV"	cre_Doc_Template_Mgt
+SELECT count(*) FROM Templates WHERE Template_Type_Code = "CV"	cre_Doc_Template_Mgt
+SELECT Version_Number , Template_Type_Code FROM Templates WHERE Version_Nummer > 5	cre_Doc_Template_Mgt
+SELECT Version_Number , Template_Type_Code FROM Templates WHERE Version_Nummer > 5	cre_Doc_Template_Mgt
+SELECT Template_Type_Code , count(*) FROM Templates	cre_Doc_Template_Mgt
+SELECT Template_type_code , count(*) FROM Ref_Template_Types GROUP BY Template_Type_Code	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Ref_Template_Types GROUP BY Template_type_code ORDER BY count(*) DESC LIMIT 1	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Ref_Template_Types ORDER BY Template_type_Code DESC LIMIT 1	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Ref_Template_Types WHERE Template_type_code > 3	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Ref_Template_Types WHERE Template_type_code > 3	cre_Doc_Template_Mgt
+SELECT Version_Number , Template_Type_Code FROM Templates	cre_Doc_Template_Mgt
+SELECT Version_Number , Template_Type_Code FROM Templates GROUP BY Template_type_code	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Templates WHERE Document_Name = "Data base"	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Templates WHERE Document_Name = "Data base"	cre_Doc_Template_Mgt
+SELECT Document_Name FROM Documents WHERE Template_Type_Code = "BK"	cre_Doc_Template_Mgt
+SELECT Document_Name FROM Documents WHERE Template_Type_Code = "BK"	cre_Doc_Template_Mgt
+SELECT Template_Type_Code , count(*) FROM Ref_Template_Types GROUP BY Template_type_code	cre_Doc_Template_Mgt
+SELECT Template_Type_Code , count(*) FROM Ref_Template_Types GROUP BY Template_type_code	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Ref_Template_Types ORDER BY count(*) DESC LIMIT 1	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Ref_Template_Types ORDER BY Template_type_Code DESC LIMIT 1	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Ref_Template_Types	cre_Doc_Template_Mgt
+SELECT Template_Type_Code FROM Ref_Template_Types WHERE Template_type_code NOT IN (SELECT template_type FROM Documents)	cre_Doc_Template_Mgt
+SELECT Template_type_code , Template_Type_Description FROM Ref_Template_Types	cre_Doc_Template_Mgt
+SELECT Template_type_code , Template_Type_Description FROM Ref_Template_Types	cre_Doc_Template_Mgt
+SELECT Template_Type_Description FROM Ref_Template_Types WHERE Template_type_code = "AD"	cre_Doc_Template_Mgt
+SELECT Template_Type_Description FROM Ref_Template_Types WHERE Template_type_code = "AD"	cre_Doc_Template_Mgt
+SELECT Template_type_code FROM Ref_Template_Types WHERE Template_Type_Description = "Book"	cre_Doc_Template_Mgt
+SELECT Template_type_code FROM Ref_Template_Types WHERE Template_Type_Description = "Book"	cre_Doc_Template_Mgt
+SELECT DISTINCT Template_Type_Description FROM Documents	cre_Doc_Template_Mgt
+SELECT Template_Type_Description FROM Ref_Template_Types	cre_Doc_Template_Mgt
+SELECT Template_ID FROM Templates WHERE Template_Type_Description = "Presentation"	cre_Doc_Template_Mgt
+SELECT Template_ID FROM Templates WHERE Template_Type_Description = "Presentation"	cre_Doc_Template_Mgt
+SELECT count(*) FROM Paragraphs	cre_Doc_Template_Mgt
+SELECT count(*) FROM Paragraphs	cre_Doc_Template_Mgt
+SELECT count(*) FROM Paragraphs WHERE Document_Name = "Summer Show"	cre_Doc_Template_Mgt
+SELECT count(*) FROM Paragraphs WHERE Document_Name = "Summer Show"	cre_Doc_Template_Mgt
+SELECT Other_Details FROM Paragraphs WHERE Paragraph_Text = 'Korea '	cre_Doc_Template_Mgt
+SELECT Other_Details FROM Paragraphs WHERE Paragraph_Text LIKE "%Korea%"	cre_Doc_Template_Mgt
+SELECT Document_ID , Paragraph_Text FROM Paragraphs WHERE Document_Name = "Welcome to NY"	cre_Doc_Template_Mgt
+SELECT Document_ID , Paragraph_Text FROM Paragraphs WHERE Document_Name = "Welcome to NY"	cre_Doc_Template_Mgt
+SELECT Paragraph_Text FROM Paragraphs WHERE Document_ID = "Customer reviews"	cre_Doc_Template_Mgt
+SELECT Paragraph_Text FROM Paragraphs WHERE Document_Name = "Customer reviews"	cre_Doc_Template_Mgt
+SELECT Document_ID , count(*) FROM Paragraphs ORDER BY Paragraph_ID	cre_Doc_Template_Mgt
+SELECT Document_ID , count(*) FROM Paragraphs ORDER BY Paragraph_ID	cre_Doc_Template_Mgt
+SELECT Document_ID , Document_Name , count(*) FROM Paragraphs	cre_Doc_Template_Mgt
+SELECT Document_ID , Document_Name , count(*) FROM Paragraphs	cre_Doc_Template_Mgt
+SELECT Document_ID FROM Paragraphs HAVING count(*) >= 2	cre_Doc_Template_Mgt
+SELECT Document_ID FROM Paragraphs WHERE Paragraph_Text > 2	cre_Doc_Template_Mgt
+SELECT Document_ID , Document_Name FROM Paragraphs ORDER BY count(*) LIMIT 1	cre_Doc_Template_Mgt
+SELECT Document_ID , Document_Name FROM Paragraphs ORDER BY Paragraph_ID DESC LIMIT 1	cre_Doc_Template_Mgt
+SELECT Document_ID FROM Paragraphs ORDER BY count(*) LIMIT 1	cre_Doc_Template_Mgt
+SELECT Document_ID FROM Paragraphs ORDER BY Other_Details LIMIT 1	cre_Doc_Template_Mgt
+SELECT Document_ID FROM Paragraphs WHERE Paragraph_Text > 1	cre_Doc_Template_Mgt
+SELECT Document_ID FROM Paragraphs WHERE Paragraph_ID > 1	cre_Doc_Template_Mgt
+SELECT Document_ID FROM Paragraphs WHERE Paragraph_Text = "Brazil" AND Paragraphschadenfreude = "Ireland"	cre_Doc_Template_Mgt
+SELECT Document_ID FROM Paragraphs WHERE Paragraph_Text LIKE "%Brazil%" AND "%Ireland%"	cre_Doc_Template_Mgt
+SELECT count(*) FROM teacher	course_teach
+SELECT count(*) FROM teacher	course_teach
+SELECT Name FROM teacher ORDER BY Age ASC	course_teach
+SELECT Name FROM teacher ORDER BY Age ASC	course_teach
+SELECT Age , Hometown FROM teacher	course_teach
+SELECT Age , Hometown FROM teacher	course_teach
+SELECT Name FROM teacher WHERE Hometown = " Little Lever Urban District"	course_teach
+SELECT Name FROM teacher WHERE Hometown = " Little Lever Urban District"	course_teach
+SELECT Name FROM teacher WHERE Age = 32 OR Age = 33	course_teach
+SELECT Name FROM teacher WHERE Age = 32 OR Age = 33	course_teach
+SELECT Hometown FROM teacher ORDER BY Age LIMIT 1	course_teach
+SELECT Hometown FROM teacher ORDER BY Age LIMIT 1	course_teach
+SELECT Hometown , count(*) FROM teacher	course_teach
+SELECT Hometown , count(*) FROM teacher	course_teach
+SELECT Hometown FROM teacher ORDER BY Hometown DESC LIMIT 1	course_teach
+SELECT Hometown FROM teacher ORDER BY count(*) DESC LIMIT 1	course_teach
+SELECT Hometown FROM teacher GROUP BY Hometown HAVING count(*) >= 2	course_teach
+SELECT Hometown FROM teacher GROUP BY Hometown HAVING count(*) >= 2	course_teach
+SELECT Name , Course FROM course_arrange	course_teach
+SELECT Name , Course FROM teacher	course_teach
+SELECT Name FROM teacher ORDER BY Name ASC	course_teach
+SELECT Name FROM teacher ORDER BY Name ASC	course_teach
+SELECT Name FROM teacher WHERE Course = "Math"	course_teach
+SELECT Name FROM teacher WHERE Course = "Math"	course_teach
+SELECT Name , count(*) FROM teacher	course_teach
+SELECT Name , count(*) FROM teacher	course_teach
+SELECT Name FROM teacher GROUP BY Name HAVING count(*) >= 2	course_teach
+SELECT Name FROM teacher HAVING count(*) >= 2	course_teach
+SELECT Name FROM teacher WHERE Teacher_ID NOT FROM course_arrange	course_teach
+SELECT Name FROM teacher WHERE Teacher_ID NOT FROM course_arrange	course_teach
+SELECT count(*) FROM visitor WHERE Age  30	museum_visit
+SELECT Name FROM visitor WHERE Level_of_membership > 4 ORDER BY Level_ Of_Mitgliedship	museum_visit
+SELECT avg(Age) FROM visitor WHERE Level_of_membership > 4	museum_visit
+SELECT Name , Level_of_membership FROM visitor WHERE Membership_Level > 4 ORDER BY Age FROM visitor	museum_visit
+SELECT Museum_ID , Name FROM museum ORDER BY Num_of_Staff DESC LIMIT 1	museum_visit
+SELECT avg(Num_of_Staff) FROM museum WHERE Open_Year > 2009	museum_visit
+SELECT Open_Year , Num_of_Staff FROM museum WHERE Name = "Plaza Museum"	museum_visit
+SELECT Name FROM museum WHERE Num_of_Staff > (SELECT min(Num_ of_Spent) FROM museum AS T1 JOIN visit AS T2 ON T1.Museum_ID = T2.MUSEUM_ID WHER timpului = "2010")	museum_visit
+SELECT T1.visitor_ID , T1.Name , Age FROM visitor AS T1 JOIN museum AS T2 ON T1.Museum_ID = T2.MUSEUM_ID HAVING count(*) > 1	museum_visit
+SELECT visitor_ID , Name , Level_of_membership FROM visitor WHERE Total_spent > (SELECT max(T1.Total_Spent) FROM visit AS T1 JOIN museum AS T2 ON T1.Museum_ID = T2.MUSEUM_ID)	museum_visit
+SELECT T1.Museum_ID , T1.Name FROM museum AS T1 JOIN visit AS T2 ON T1.Musée_ID = T2.MUSEUM_ID ORDER BY T1.Total_spent DESC LIMIT 1	museum_visit
+SELECT Name FROM museum WHERE Museum_ID NOT IN (SELECT museum_ID FROM visitor)	museum_visit
+SELECT Name , Age FROM visitor ORDER BY Num_of_Ticket DESC LIMIT 1	museum_visit
+SELECT avg(Num_of_Ticket) , max(Num_ of_ticket) FROM visit	museum_visit
+SELECT Total_spent FROM visitor WHERE Level_of_membership = 1	museum_visit
+SELECT Name FROM visitor WHERE Open_Year > 2009 AND Open_year > 2011	museum_visit
+SELECT count(*) FROM visitor WHERE Open_Year > 2010	museum_visit
+SELECT count(*) FROM museum WHERE Open_Year > 2013 OR Open_year  2008	museum_visit
+SELECT count(*) FROM players	wta_1
+SELECT count(*) FROM players	wta_1
+SELECT count(*) FROM matches	wta_1
+SELECT count(*) FROM matches	wta_1
+SELECT first_name , birth_date FROM players WHERE country_code = "USA"	wta_1
+SELECT first_name , birth_date FROM players WHERE country_code = "USA"	wta_1
+SELECT avg(loser_age) , max(loser_aged) FROM matches	wta_1
+SELECT avg(loser_age) , max(loser_aged) FROM matches	wta_1
+SELECT avg(Ranking) FROM matches	wta_1
+SELECT avg(Ranking) FROM matches	wta_1
+SELECT count(*) FROM matches WHERE loser_hand = "loser_hand"	wta_1
+SELECT count(*) FROM matches WHERE loser_aged = "Lost"	wta_1
+SELECT count(DISTINCT country_code) FROM players	wta_1
+SELECT count(DISTINCT country_code) FROM players	wta_1
+SELECT count(DISTINCT name) FROM matches	wta_1
+SELECT count(DISTINCT loser_name) FROM matches	wta_1
+SELECT T1.first_name , T1.last_name FROM matches AS T1 JOIN tourney AS T2 ON T1.winner_id = T2.Winner_ID WHERE T2.best_of > 10	wta_1
+SELECT tours FROM matches WHERE best_of > 10	wta_1
+SELECT T1.first_name , T1.last_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.player_ID WHERE T2.birth_date = "2013" AND T1.birth_ date = "2016"	wta_1
+SELECT first_name , last_name FROM players WHERE birth_date = 2013 AND birth_ date = 2016	wta_1
+SELECT count(*) FROM matches WHERE year = 2013 OR YEAR = 2016	wta_1
+SELECT count(*) FROM matches WHERE year = 2013 OR year = 2016	wta_1
+SELECT country_code , first_name FROM players WHERE tourney = "WTA Championships" AND tournament = "Australian Open"	wta_1
+SELECT first_name , country_code FROM players WHERE WTA Championships = "WTA" AND Australian Open = "Australian Open"	wta_1
+SELECT T1.first_name , T1.last_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellend Spannungsmäßigkeits Spannungsläufigkeitsunterricht	wta_1
+SELECT T1.first_name , T1.last_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellend Spannungsmäßigkeits Spannungsläufigkeitsunterricht	wta_1
+SELECT first_name , last_name FROM players ORDER BY birth_date	wta_1
+SELECT first_name , last_name FROM players ORDER BY birth_date	wta_1
+SELECT first_name , last_name FROM players WHERE hand = "L" ORDER BY birth_date	wta_1
+SELECT first_name , last_name FROM players WHERE hand = "left" ORDER BY birth_date	wta_1
+SELECT first_name , country_code FROM players GROUP BY country_Code ORDER BY count(*) DESC LIMIT 1	wta_1
+SELECT first_name , country_code FROM players GROUP BY country_Code ORDER BY count(*) DESC LIMIT 1	wta_1
+SELECT birth_date FROM matches ORDER BY count(*) DESC LIMIT 1	wta_1
+SELECT birth_date FROM matches ORDER BY count(*) DESC LIMIT 1	wta_1
+SELECT T1.first_name , T1.ranking_points FROM players AS T1 JOIN rankings AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellend Spannungsmäßigkeits Spannungsläufigkeitssteigert Spannungsflüssigkeitsbedingt Spannungsempfindlichkeitsmäßigigkeitsbedingtspannungsmäßigspannungsflüssigigkeitsmäßiggeschwindigkeitslässigigkeitslässigkeitslässigspannungslässiggeschwindigkeitskräftiggeschwindigkeitsmäßigzügigkeitskräftigspannungsempfindlichspannungsläufiggeschwindigkeitsempfindlichigkeitskräftigigkeitsläufigzügigigkeitswissenschaftlichzügigkeitsesempfindlichkeitseslässigzügigkeitsoftspannungskräftigzügigkeitempfindlichkeitempfindlichzügigkeitmäßigkeitmäßigzügigigkeitempfindlichkeitkräftigzügigigkeitmäßigigkeitmäßigkeitempfindlichitätempfindlichkeitmäßig	wta_1
+SELECT T1.first_name , T1.last_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellend Spannungsmäßigkeit gesundes Spannungsempfindlichkeit gesunderseits	wta_1
+SELECT T1.first_name , T1.last_name FROM players AS T1 JOIN rankings AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellend Spannungsmäßigkeits Spannungsläufigkeitssteigert Spannungsflüssigkeitsbedingt Spannungslässigkeitsmäßigigkeitsbedingtspannungsempfindlichkeitslässigigkeitsmäßigspannungsmäßiggeschwindigkeitslässigspannungslässiggeschwindigkeitskräftiggeschwindigkeitsmäßigzügigkeitsflüssiggeschwindigkeitsempfindlichspannungskräftigspannungsflüssigigkeitsempfindlichigkeitslässigzügigigkeitskräftigigkeitswirksamigkeitsläufigigkeitsverständlichkeitskräftigleitungsmäßigleitungsflüssigleitungslässigleitungsempfindlichleitungsbedingtleitungswirksamkeitsläufigleitungskräftigunterrichtsmäßigunterrichtsbedingtunterrichts	wta_1
+SELECT T1.first_name , T1.last_name FROM players AS T1 JOIN rankings AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellend Spannungsmäßigkeit gesundes Spannungsempfindlichkeit gesunderseits	wta_1
+SELECT T1.first_name , T1.last_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellen möchtest muzicalisiert mittels T1. Spieler wechselnziertenfalls mittels T2.winner_igelegt auseinanderzusetzen	wta_1
+SELECT T1.first_name , T1.last_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellend Spannungsmäßigkeits Spannungslässigkeitssteigert Spannungsempfindlichkeits erhöht Spannungsflüssigkeitsbedingt Spannungsdichte Spannungsförderspannungsspannungs Spannungsweise Spannungsschleunigspannungsgeschwindigkeit Spannungsgeschwindigkeitsspannung Spannungsspannungsweise Spannungsweisespannungsbewegungsspannungspannungsleitung Spannungsverhältnisse Spannungsbewegungsweise Spannungsentwurf Spannungsstörungsgeschwindigkeitsweise Spannungsesgeschwindigkeitsgeschwindigkeitspannungsrichtung SpannungsÜbertragungsgeschwindigkeit garantiert Spannungsbindungsgeschwindigkeit ermöglicht Spannungsleitungsgeschwindigkeit kontinuierlich SpannungsStörungsgeschwindigkeit gewährleistet	wta_1
+SELECT avg( ranking) , first_name FROM players	wta_1
+SELECT first_name , avg(ranking_points) FROM players	wta_1
+SELECT sum( ranking_points) , first_name FROM players	wta_1
+SELECT first_name , sum(ranking_points) FROM players	wta_1
+SELECT count(*) , country_code FROM players	wta_1
+SELECT country_code , count(*) FROM players GROUP BY country_ code	wta_1
+SELECT country_code FROM players ORDER BY count(*) DESC LIMIT 1	wta_1
+SELECT country_code FROM players ORDER BY count(*) DESC LIMIT 1	wta_1
+SELECT country_code FROM players WHERE count(*) > 50	wta_1
+SELECT country_code FROM players WHERE count(*) > 50	wta_1
+SELECT count(*) , rankings FROM rankings GROUP BY rankings	wta_1
+SELECT count(*) , rankings FROM rankings GROUP BY rankings	wta_1
+SELECT count(*) , année FROM matches GROUP BY année	wta_1
+SELECT count(*) , année FROM matches GROUP BY année	wta_1
+SELECT T1.first_name , T1.last_name FROM matches AS T1 JOIN players AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellen möchtest muzicalisiert mittels T2.winner_igelegt auseinanderzusetzen	wta_1
+SELECT T1.first_name , T1.last_name FROM matches AS T1 JOIN players AS T2 ON T1.player_id = T2.player_ Zuschauer zufriedenstellend Spannungsmäßigkeits Spannungslässigkeitssteigert Spannungsflüssigkeits erhöht Spannungsempfindlichkeitsbedingt Spannungsläufigkeitsmäßigigkeitsbedingtspannungsmäßigspannungslässigigkeitsmäßiggeschwindigkeitslässiggeschwindigkeitsmäßigzügigigkeitslässigzügigkeitsläufigigkeitskräftigigkeitsflüssigigkeitstechnischigkeitslogischigkeitspolitischigkeitswirksamigkeitsversichertigkeitsläufigleitungsbedingtleitungsmäßigunterrichtsbedingtunterrichtsmäßigsetzungsbedingtfertigleitungswissenschaftlichleitungstechnischleitungsgesteuertleitungsdürftigleitungs gezieltleitungspolitischleitungslässigleitung	wta_1
+SELECT count(DISTINCT winner_hand) FROM matches WHERE loser_hand = "left handed"	wta_1
+SELECT count(*) FROM players WHERE loser_hand = "Lose" AND winner_ht = "WTA Championships"	wta_1
+SELECT first_name , country_code , birth_date FROM players ORDER BY ranking_points DESC LIMIT 1	wta_1
+SELECT first_name , country_code , birth_date FROM players ORDER BY ranking_points DESC LIMIT 1	wta_1
+SELECT count(*) , hand FROM players GROUP BY hand	wta_1
+SELECT count(*) , hand FROM players GROUP BY hand	wta_1
+SELECT count(*) FROM ship WHERE result = "Captured"	battle_death
+SELECT name , tonnage FROM ship ORDER BY name DESC	battle_death
+SELECT name , date , result FROM battle	battle_death
+SELECT max(toll) , min(tolling) FROM death GROUP BY death	battle_death
+SELECT avg(Injured) FROM death GROUP BY Injured	battle_death
+SELECT T2.killed , T1.injured FROM ship AS T1 JOIN death AS T2 ON T1.caused_by_ship_id = T2.id WHERE T1.tonnage = 't'	battle_death
+SELECT name , result FROM battle WHERE bulgarian_commander != 'Boril'	battle_death
+SELECT DISTINCT id , name FROM ship WHERE ship_type = 'Brig'	battle_death
+SELECT T2.id , T1.name FROM battle AS T1 JOIN death AS T2 ON T1.id = T2. pierdut_in_battle incendium BY T3.id HAVING count(*) > 10	battle_death
+SELECT T1.id , T1.name FROM ship AS T1 JOIN death AS T2 ON T1.caused_by_ship_id = T2.id ORDER BY T1.injured DESC LIMIT 1	battle_death
+SELECT DISTINCT name FROM battle WHERE bulgarian_commander = "Kaloyan" AND latin_commanders = "Baldwin I"	battle_death
+SELECT count(DISTINCT result) FROM battle	battle_death
+SELECT count(*) FROM ship WHERE tonnage = '225'	battle_death
+SELECT T1.name , T1.date FROM battle AS T1 JOIN ship AS T2 ON T1.id = T2.lost_in_battle WHERE T2.name = 'Lettice' AND T3.name = "HMS Atalanta"	battle_death
+SELECT name , results , bulgarian_commander FROM battle WHERE id NOT IN (SELECT T2. pierdut_in_battle FROM ship AS T1 JOIN battle AS T2 ON T1.id = T2.lost_ in_baculty WHER timpului = "English Channel")	battle_death
+SELECT note FROM death WHERE killed = 'East'	battle_death
+SELECT T1.address_id FROM Addresses WHERE T1.line_1, T2.line_2, T3.line_1.lines = "1" AND T1. line_1.liners = "2"	student_transcripts_tracking
+SELECT line_1 , line_2 FROM Addresses	student_transcripts_tracking
+SELECT count(*) FROM Courses	student_transcripts_tracking
+SELECT count(*) FROM Courses	student_transcripts_tracking
+SELECT course_description FROM Courses	student_transcripts_tracking
+SELECT course_description FROM Courses	student_transcripts_tracking
+SELECT zip_postcode FROM Addresses WHERE city = "Port Chelsea"	student_transcripts_tracking
+SELECT zip_postcode FROM Addresses WHERE city = "Port Chelsea"	student_transcripts_tracking
+SELECT department_name , department_id FROM Degree_Programs ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT department_name , department_id FROM Departments ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT count(*) FROM Departments	student_transcripts_tracking
+SELECT count(DISTINCT department_name) FROM Departments	student_transcripts_tracking
+SELECT count(*) FROM Degree_Programs	student_transcripts_tracking
+SELECT count(*) FROM Degree_Programs	student_transcripts_tracking
+SELECT count(*) FROM Degree_Programs WHERE department_name = "engineering"	student_transcripts_tracking
+SELECT count(*) FROM Degree_Programs WHERE department_name = "engineering"	student_transcripts_tracking
+SELECT section_name , section_description FROM Sections	student_transcripts_tracking
+SELECT section_name , section_description FROM Sections	student_transcripts_tracking
+SELECT course_name , course_id FROM Courses HAVING count(*) >= 2	student_transcripts_tracking
+SELECT course_name , course_id FROM Courses HAVING count(*)  2	student_transcripts_tracking
+SELECT section_name FROM Sections ORDER BY subsection_name	student_transcripts_tracking
+SELECT section_name FROM Sections ORDER BY subsection_name	student_transcripts_tracking
+SELECT semester_name , semester_id FROM Student_Enrolment ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT semester_name , semester_id FROM Semesters GROUP BY semester_identified ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT department_description FROM Departments WHERE department_name = "computer"	student_transcripts_tracking
+SELECT department_description FROM Departments WHERE department_name = "computer"	student_transcripts_tracking
+SELECT T1.first_name , T1. middle_name FROM Student_Enrolment AS T1 JOIN Semesters AS T2 ON T1.semester_id = T2.student_enrolment_i Handelns Spannungsmäßigkeits = T1.degree_program_i verbunden Spannungsläufigkeits Spannungsweise Spannungslässigkeits verbindet Spannungsempfindlichkeits garantiert Spannungswürdigkeits	student_transcripts_tracking
+SELECT first_name , middle_name FROM Students WHERE student_enrolment_id FROM Student_Enrolment WHERe semester_name = 1	student_transcripts_tracking
+SELECT first_name , middle_name FROM Student_Enrolment WHERE degree_program_id = "Bachelor"	student_transcripts_tracking
+SELECT first_name , middle_name FROM Students WHERE degree_program_id = "Bachelors"	student_transcripts_tracking
+SELECT degree_program_id FROM Student_Enrolment ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT degree_summary_name FROM Student_Enrolment ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT student_enrolment_id , degree_summary_name FROM Student_Enrolment ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT degree_program_id , degree_summary_name FROM Degree_Programs ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT student_enrolment_id , first_name , middle_name FROM Student_Enrolment ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT T1.first_name , T1. middle_name FROM Student_Enrolment AS T1 JOIN Students AS T2 ON T1.student_enrolment_id = T2.studENT_ Enrollment_ID ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT semester_name FROM Semesters	student_transcripts_tracking
+SELECT semester_name FROM Semesters WHERE semester_id FROM Student_Enrolment	student_transcripts_tracking
+SELECT course_name FROM Student_Enrolment_Courses	student_transcripts_tracking
+SELECT course_name FROM Student_Enrolment_Courses	student_transcripts_tracking
+SELECT course_name FROM Courses ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT course_name FROM Student_Enrolment_Courses ORDER BY count(*) DESC LIMIT 1	student_transcripts_tracking
+SELECT last_name FROM Students WHERE current_address_id FROM Addresses AS T1 JOIN Students AS T2 ON T1.current_addeddress_igung = T2.administer_i Handelns LIMIT 1	student_transcripts_tracking
+SELECT last_name FROM Students WHERE city = "North Carolina"	student_transcripts_tracking
+SELECT transcript_date , transcript_id FROM Transcripts HAVING count(*) >= 2	student_transcripts_tracking
+SELECT transcript_date , transcript_id FROM Transcript_Contents HAVING count(*) >= 2	student_transcripts_tracking
+SELECT phone_number FROM Addresses WHERE first_name = "Timmothy" AND last_name="Ward"	student_transcripts_tracking
+SELECT mobile_phone FROM Students WHERE first_name = "Timmothy Ward"	student_transcripts_tracking
+SELECT T1.first_name , T1. middle_name FROM Students AS T1 JOIN Student_Enrolment AS T2 ON T1.student_id = T2.studENT_ID	student_transcripts_tracking
+SELECT first_name , middle_name FROM Students ORDER BY last_name DESC LIMIT 1	student_transcripts_tracking
+SELECT first_name , middle_name FROM Students ORDER BY last_name LIMIT 1	student_transcripts_tracking
+SELECT first_name , middle_name FROM Students ORDER BY last_name LIMIT 1	student_transcripts_tracking
+SELECT first_name FROM Students WHERE permanent_address_id FROM Students	student_transcripts_tracking
+SELECT first_name FROM Students WHERE permanent_address_id FROM Students	student_transcripts_tracking
+SELECT current_address_id , count(*) FROM Addresses GROUP BY current_Address métalliques	student_transcripts_tracking
+SELECT T1.address_id , T1.line_1, T2.line_2 FROM Addresses AS T1 JOIN Addresseses AS T2 ON T2.adjustement_idded = T3.administer_igelegt auseinanderzusetzen	student_transcripts_tracking
+SELECT transcript_date FROM Transcripts	student_transcripts_tracking
+SELECT avg(transcript_date) FROM Transcripts	student_transcripts_tracking
+SELECT transcript_date , other_details FROM Transcripts	student_transcripts_tracking
+SELECT transcript_date , other_details FROM Transcripts	student_transcripts_tracking
+SELECT count(*) FROM Transcripts	student_transcripts_tracking
+SELECT count(*) FROM Transcripts	student_transcripts_tracking
+SELECT transcript_date FROM Transcripts	student_transcripts_tracking
+SELECT transcript_date FROM Transcripts	student_transcripts_tracking
+SELECT count(*) , transcript_id FROM Transcript_Contents WHERE transcript_date = (SELECT max(transcript_date) FROM Student_Enrolment_Courses)	student_transcripts_tracking
+SELECT count(*) , student_enrolment_id FROM Transcript_Contents	student_transcripts_tracking
+SELECT transcript_date , transcript_id FROM Transcripts ORDER BY count(*) LIMIT 1	student_transcripts_tracking
+SELECT transcript_date , transcript_id FROM Transcripts ORDER BY count(*) LIMIT 1	student_transcripts_tracking
+SELECT semester_name FROM Student_Enrolment WHERE student_enrolment_id = "Major" AND student_name = "Bachelor"	student_transcripts_tracking
+SELECT semester_id FROM Student_Enrolment WHERE semester_name = "Masters" AND semester_description = "Bachelors"	student_transcripts_tracking
+SELECT count(DISTINCT current_address_id) FROM Addresses	student_transcripts_tracking
+SELECT count(*) FROM Addresses	student_transcripts_tracking
+SELECT other_details FROM Students ORDER BY other_Details	student_transcripts_tracking
+SELECT other_details FROM Students ORDER BY other_Details	student_transcripts_tracking
+SELECT section_description FROM Sections WHERE section_name = "h"	student_transcripts_tracking
+SELECT section_description FROM Sections WHERE section_name = "h"	student_transcripts_tracking
+SELECT first_name FROM Students WHERE permanent_address_id = "Haiti" OR cell_phone = "09700166582"	student_transcripts_tracking
+SELECT first_name FROM Students WHERE permanent_address_id = "Haiti" OR cell_phone = "09700166582"	student_transcripts_tracking
+SELECT Title FROM Cartoon ORDER BY Title	tvshow
+SELECT Title FROM Cartoon ORDER BY Title	tvshow
+SELECT Directed_by FROM Cartoon WHERE DirectED_by = "Ben Jones"	tvshow
+SELECT Title FROM Cartoon WHERE Directed_by = "Ben Jones"	tvshow
+SELECT count(*) FROM Cartoon WHERE Written_by = "Joseph Kuhr"	tvshow
+SELECT count(*) FROM Cartoon WHERE Written_by = "James Kuhr"	tvshow
+SELECT Title , Directed_by FROM Cartoon ORDER BY Original_air_date	tvshow
+SELECT Title , Directed_by FROM Cartoon ORDER BY Original_air_date	tvshow
+SELECT Title FROM Cartoon WHERE Directed_by = "Ben Jones" OR Directee = "Brandon Vietti"	tvshow
+SELECT Title FROM Cartoon WHERE Directed_by = "Ben Jones" OR Directee = "Brandon Vietti"	tvshow
+SELECT Country , count(*) FROM TV_Channel GROUP BY Country	tvshow
+SELECT Country , count(*) FROM TV_Channel GROUP BY Country	tvshow
+SELECT count(DISTINCT series_name) , Content FROM TV_channel	tvshow
+SELECT count(DISTINCT series_name) , Content FROM TV_channel	tvshow
+SELECT Content FROM TV_channel WHERE series_name = "Sky Radio"	tvshow
+SELECT Content FROM TV_series WHERE series_name = "Sky Radio"	tvshow
+SELECT Package_option FROM TV_channel WHERE series_name = "Sky Radio"	tvshow
+SELECT Package_options FROM TV_channel WHERE series_name = "Sky Radio"	tvshow
+SELECT count(*) FROM TV_channel WHERE Language = "English"	tvshow
+SELECT count(*) FROM TV_channel WHERE Language = "English"	tvshow
+SELECT Language , count(*) FROM TV_Channel ORDER BY Language LIMIT 1	tvshow
+SELECT Language , count(*) FROM TV_Channel GROUP BY Language	tvshow
+SELECT Language , count(*) FROM TV_channel	tvshow
+SELECT Language , count(*) FROM TV_channel	tvshow
+SELECT series_name FROM TV_channel WHERE title = "The Rise of the Blue Beetle!"	tvshow
+SELECT series_name FROM TV_channel WHERE title = "The Rise of the Blue Beetle"	tvshow
+SELECT Title FROM Cartoon WHERE series_name = "Sky Radio"	tvshow
+SELECT Title FROM Cartoon WHERE series_name = "Sky Radio"	tvshow
+SELECT Episode FROM TV_series ORDER BY Rating	tvshow
+SELECT Episode FROM TV_series ORDER BY Rating	tvshow
+SELECT Episode , Rating FROM TV_series ORDER BY Rating DESC LIMIT 3	tvshow
+SELECT Episode , Rating FROM TV_series ORDER BY Rating DESC LIMIT 3	tvshow
+SELECT min(Share) , max(Share?) FROM TV_series	tvshow
+SELECT max(Share) , min(Share?) FROM TV_series	tvshow
+SELECT Air_Date FROM TV_series WHERE Episode = "A Love of a Lifetime"	tvshow
+SELECT Air_Date FROM TV_series WHERE Episode = "A Love of a Lifetime"	tvshow
+SELECT Weekly_Rank FROM TV_series WHERE Episode = "A Love of a Lifetime"	tvshow
+SELECT Rating FROM TV_series WHERE Episode = "A Love of a Lifetime"	tvshow
+SELECT series_name FROM TV_channel WHERE Episode = "A Love of a Lifetime"	tvshow
+SELECT series_name FROM TV_series WHERE Episode = "A Love of a Lifetime"	tvshow
+SELECT Episode FROM TV_series WHERE series_name = "Sky Radio"	tvshow
+SELECT Episode FROM TV_series WHERE series_name = "Sky Radio"	tvshow
+SELECT Directed_by , count(*) FROM Cartoon	tvshow
+SELECT Directed_by , count(*) FROM Cartoon	tvshow
+SELECT Production_code , channel FROM Cartoon ORDER BY Original_air_date LIMIT 1	tvshow
+SELECT Produktion_code , channel FROM Cartoon ORDER BY Production_code DESC LIMIT 1	tvshow
+SELECT package_ choice , series_name FROM TV_channel WHERE language = "High Definition"	tvshow
+SELECT package_options , series_name FROM TV_Channel WHERE language = "High Definition"	tvshow
+SELECT Country FROM TV_Channel WHERE Written_by = "Todd Casey"	tvshow
+SELECT Country FROM Cartoon WHERE Written_by = "Todd Casey"	tvshow
+SELECT Country FROM TV_Channel WHERE Written_by = "Todd Casey"	tvshow
+SELECT Country FROM Cartoon WHERE Written_by = "Todd Casey"	tvshow
+SELECT series_name , Country FROM TV_Channel WHERE Directed_by = "Ben Jones" AND Directee = "Michael Chang"	tvshow
+SELECT series_name , Country FROM TV_Channel WHERE Directed_by = "Ben Jones" AND Directee = "Michael Chang"	tvshow
+SELECT Pixel_aspect_ratio_PAR , Country FROM TV_channel WHERE Language = "English"	tvshow
+SELECT Pixel_aspect_ratio_PAR , Country FROM TV_channel WHERE Language = "English"	tvshow
+SELECT Country FROM TV_Channel HAVING count(*) >= 2	tvshow
+SELECT T2.id FROM TV_channel AS T1 JOIN TV_Channel AS T2 ON T1.id = T3.id HAVING count(*) > 2	tvshow
+SELECT id FROM TV_channel WHERE Directed_by = "Ben Jones"	tvshow
+SELECT id FROM TV_channel WHERE Directed_by = "Ben Jones"	tvshow
+SELECT Package FROM Cartoon WHERE Directed_by = "Ben Jones"	tvshow
+SELECT T1.Packages FROM TV_Channel AS T1 JOIN Cartoon AS T2 ON T1.id = T2.Channele WHERE Directed_by = "Ben Jones"	tvshow
+SELECT count(*) FROM poker_player	poker_player
+SELECT count(*) FROM poker_player	poker_player
+SELECT Earnings FROM poker_player ORDER BY Earners DESC	poker_player
+SELECT Earnings FROM poker_player ORDER BY Earners DESC	poker_player
+SELECT Final_Table_Made , Best_Finish FROM poker_player	poker_player
+SELECT Final_Table_Made , Best_Finish FROM poker_player	poker_player
+SELECT avg(Earnings) FROM poker_player	poker_player
+SELECT avg(Earnings) FROM poker_player	poker_player
+SELECT Money_Rank FROM poker_player ORDER BY Earnings DESC LIMIT 1	poker_player
+SELECT Money_Rank FROM poker_player ORDER BY Earnings DESC LIMIT 1	poker_player
+SELECT max(Final_Table_Made) FROM poker_player WHERE Earnings  200000	poker_player
+SELECT max(Final_Table_Made) FROM poker_player WHERE Earnings  200000	poker_player
+SELECT Name FROM people	poker_player
+SELECT Name FROM people	poker_player
+SELECT Name FROM poker_player WHERE Earnings > 300000	poker_player
+SELECT Name FROM poker_player WHERE Earnings > 300000	poker_player
+SELECT Name FROM poker_player ORDER BY Final_Table_Made ASC	poker_player
+SELECT Name FROM poker_player ORDER BY Final_Table_Made ASC	poker_player
+SELECT Birth_Date FROM poker_player ORDER BY Earnings LIMIT 1	poker_player
+SELECT Birth_Date FROM people ORDER BY Earnings LIMIT 1	poker_player
+SELECT Money_Rank FROM poker_player ORDER BY Height DESC LIMIT 1	poker_player
+SELECT Money_Rank FROM poker_player ORDER BY Height DESC LIMIT 1	poker_player
+SELECT avg(Earnings) FROM poker_player WHERE Height > 200	poker_player
+SELECT avg(Earnings) FROM poker_player WHERE Height > 200	poker_player
+SELECT Name FROM poker_player ORDER BY Earnings DESC	poker_player
+SELECT Name FROM poker_player ORDER BY Earnings DESC	poker_player
+SELECT Nationality , count(*) FROM people GROUP BY Nationality	poker_player
+SELECT Nationality , count(*) FROM people	poker_player
+SELECT Nationality FROM people ORDER BY Nationality DESC LIMIT 1	poker_player
+SELECT Nationality FROM people GROUP BY Nationality ORDER BY count(*) DESC LIMIT 1	poker_player
+SELECT Nationality FROM people GROUP BY Nationality HAVING count(*) >= 2	poker_player
+SELECT Nationality FROM people GROUP BY Nationality HAVING count(*) >= 2	poker_player
+SELECT Name , Birth_Date FROM people ORDER BY Name	poker_player
+SELECT Name , Birth_Date FROM people ORDER BY Name	poker_player
+SELECT Name FROM people WHERE Nationality = "Russia"	poker_player
+SELECT Name FROM people WHERE Nationality = "Russia"	poker_player
+SELECT Name FROM people WHERE People_ID NOT FROM poker_player	poker_player
+SELECT Name FROM people WHERE People_ID NOT FROM poker_player	poker_player
+SELECT count(DISTINCT Nationality) FROM people	poker_player
+SELECT count(DISTINCT Nationality) FROM people	poker_player
+SELECT count(*) FROM AREA_code_state	voter_1
+SELECT contestant_number , Contestant_name FROM CONTESTANTS ORDER BY ContestANT_name DESC	voter_1
+SELECT vote_id , phone_number , state FROM votes	voter_1
+SELECT max(area_code) , min(area_______) FROM AREA_CODE_STATE	voter_1
+SELECT created FROM votes WHERE state = "CA"	voter_1
+SELECT contestant_name FROM contestants WHERE contestants_name != "Jessie Alloway"	voter_1
+SELECT DISTINCT state , created FROM votes	voter_1
+SELECT contestant_number , Contestant_name FROM CONTESTANTS WHERE count(*) >= 2	voter_1
+SELECT contestant_number , Contestant_name FROM CONTESTANTS ORDER BY count(*) LIMIT 1	voter_1
+SELECT count(*) FROM votes WHERE state = 'NY' OR state = "CA"	voter_1
+SELECT count(*) FROM CONTESTANTS	voter_1
+SELECT area_code FROM AREA_CODE_STATE ORDER BY count(*) DESC LIMIT 1	voter_1
+SELECT created , state , contestant_number FROM VOTES WHERE Contestant_name = "Tabatha Gehling"	voter_1
+SELECT area_code FROM AREA_CODE_STATE WHERE contestant_name = 'Tabatha Gehling' AND contestants = "Kelly Clauss"	voter_1
+SELECT contestant_name FROM CONTESTANTS WHERE contestants_name LIKE "%Al%"	voter_1
+SELECT Name FROM country WHERE IndepYear > 1950	world_1
+SELECT Name FROM country WHERE Continent > 1950	world_1
+SELECT count(*) FROM country WHERE Continent = "Republic"	world_1
+SELECT count(*) FROM country WHERE CountryCode = "Republic"	world_1
+SELECT SurfaceArea FROM country WHERE Region = "Caribbean"	world_1
+SELECT SurfaceArea FROM country WHERE Region = "Carribean"	world_1
+SELECT Continent FROM country WHERE Name = "Anguilla"	world_1
+SELECT Continent FROM country WHERE Name = "Anguilla"	world_1
+SELECT Region FROM city WHERE Name = "Kabul"	world_1
+SELECT Region FROM country WHERE Region = "Kabul"	world_1
+SELECT Language FROM countrylanguage WHERE CountryCode = "Aruba"	world_1
+SELECT Language FROM countrylanguage WHERE Percentage = "Aruba"	world_1
+SELECT Population , LifeExpectancy FROM country WHERE CountryCode = "Brazil"	world_1
+SELECT Population , LifeExpectancy FROM country WHERE CountryCode = "Brazil"	world_1
+SELECT Region , Population FROM country WHERE Region = "Angola"	world_1
+SELECT Region , Population FROM country WHERE Region = "Angola"	world_1
+SELECT avg(EvaluatedLifeExpectancy) FROM country WHERE Region = "Central Africa"	world_1
+SELECT avg(LifeExpectancy) FROM country WHERE Region = "Central Africa"	world_1
+SELECT Name FROM country WHERE Region = "Asia"	world_1
+SELECT Name FROM country WHERE Region = "Aasia" AND LifeExpectancy LIMIT 1	world_1
+SELECT sum(Population) , max(GNP) FROM city WHERE Region = "Asia"	world_1
+SELECT Population FROM city WHERE Region = "Asia" ORDER BY Population DESC LIMIT 1	world_1
+SELECT avg(LifeExpectancy) FROM country WHERE Region = "Africa" AND Republic = "Republic"	world_1
+SELECT avg(LifeExpectancy) FROM country WHERE Region = "Africa" AND Republic = "Republic"	world_1
+SELECT SurfaceArea FROM country WHERE Continent = "Asia" AND Continency = "Europe"	world_1
+SELECT SurfaceArea FROM country WHERE Region = "Asia" OR Region ="Europe"	world_1
+SELECT Population FROM city WHERE District = " Gelderland"	world_1
+SELECT sum(Population) FROM city WHERE District = " Gelderland"	world_1
+SELECT avg(GNP) , sum(Population) FROM country WHERE Government = "US"	world_1
+SELECT Mean(GNP) , Total(Population) FROM country WHERE Territory = "United States"	world_1
+SELECT count(DISTINCT Language) FROM countrylanguage	world_1
+SELECT count(DISTINCT Language) FROM countrylanguage	world_1
+SELECT count(*) FROM country WHERE Region = "Africa"	world_1
+SELECT count(DISTINCT name) FROM country WHERE Region = "Africa"	world_1
+SELECT count(*) FROM countrylanguage WHERE Sprache = "Aruba"	world_1
+SELECT count(*) FROM countrylanguage WHERE Sprache = "Aruba"	world_1
+SELECT count(*) FROM countrylanguage WHERE Language = "Afghanistan"	world_1
+SELECT count(*) FROM countrylanguage WHERE Language = "Afghanistan"	world_1
+SELECT Name FROM country ORDER BY Language DESC LIMIT 1	world_1
+SELECT Name FROM country ORDER BY Percentage DESC LIMIT 1	world_1
+SELECTContinent FROM country GROUP BYContinent ORDER BY count(*) DESC LIMIT 1	world_1
+SELECTContinent FROM country GROUP BYContinent ORDER BY count(*) DESC LIMIT 1	world_1
+SELECT count(*) FROM country WHERE language = "English" AND languages = "Dutch"	world_1
+SELECT count(*) FROM country WHERE language = "English" AND languages = "Dutch"	world_1
+SELECT Name FROM country WHERE Language = "English" AND Sprache = "French"	world_1
+SELECT Name FROM country WHERE Language = "English" AND Sprache = "French"	world_1
+SELECT Name FROM country WHERE Language = "English" AND IsOfficial = "French"	world_1
+SELECT Name FROM country WHERE Language = "English" AND IsOfficial = "French"	world_1
+SELECT count(DISTINCT continent) FROM country WHERE language = "Chinese"	world_1
+SELECT count(*) FROM country WHERE language = "Chinese"	world_1
+SELECT Region FROM country WHERE Language = "English" OR Sprache = "Dutch"	world_1
+SELECT Region FROM country WHERE Language = "Dutch" OR Sprache = "English"	world_1
+SELECT CountryCode FROM country WHERE Language = "English" OR Sprache = "Dutch"	world_1
+SELECT Language FROM country WHERE IsOfficial = "English" OR Language = "Dutch"	world_1
+SELECT Language FROM country WHERE Continent = "Asian" ORDER BY Percentage DESC LIMIT 1	world_1
+SELECT Language FROM countrylanguage WHERE Language = "Asian" ORDER BY Percentage DESC LIMIT 1	world_1
+SELECT Language FROM countrylanguage WHERE CountryCode = "Republic"	world_1
+SELECT Language FROM country WHERE CountryCode = "Republic"	world_1
+SELECT Name FROM city WHERE Population LIMIT 1	world_1
+SELECT Name FROM city WHERE Language = "English" ORDER BY Population DESC LIMIT 1	world_1
+SELECT Name , Population , ExpectedLifeLength FROM country WHERE CountryCode = "Asian" AND SurfaceArea = (SELECT max(SurfaceArea) FROM country)	world_1
+SELECT Name , Population , LifeExpectancy FROM country WHERE Region = "Asia" ORDER BY SurfaceArea LIMIT 1	world_1
+SELECT avg(LifeExpectancy) FROM country WHERE Language = "English"	world_1
+SELECT Mean(LifeExpectancy) FROM country WHERE Language = "English"	world_1
+SELECT sum(Population) FROM country WHERE Language = "English"	world_1
+SELECT count(*) FROM country WHERE language = "English"	world_1
+SELECT Language FROM countrylanguage WHERE IsOfficial = " Beatrix"	world_1
+SELECT Language FROM countrylanguage WHERE IsOfficial = " Beatrix"	world_1
+SELECT sum(IsOfficial) FROM countrylanguage WHERE Continent > 1930	world_1
+SELECT count(DISTINCT Language) FROM countrylanguage WHERE Continent > 1930	world_1
+SELECT CountryCode FROM country WHERE SurfaceArea > (SELECT max(SurfaceArea) FROM country)	world_1
+SELECT CountryCode FROM country WHERE SurfaceArea > (SELECT max(SurfaceArea) FROM country)	world_1
+SELECT CountryCode FROM country WHERE Population != "Africa" AND Population  (SELECT max(Population) FROM city)	world_1
+SELECT CountryCode FROM country WHERE Population  (SELECT max(Population) FROM city WHER timpului = "Africa")	world_1
+SELECT CountryCode FROM country WHERE Population > (SELECT max(Position) FROM country)	world_1
+SELECT CountryCode FROM country WHERE Population > (SELECT max(Population) FROM country)	world_1
+SELECT CountryCode FROM country WHERE Language = "English"	world_1
+SELECT CountryCode FROM country WHERE Language = "English"	world_1
+SELECT CountryCode FROM country WHERE Language = "English"	world_1
+SELECT CountryCode FROM country WHERE Language = "English"	world_1
+SELECT CountryCode FROM country WHERE Language = "English" AND GovernmentType = "Republic"	world_1
+SELECT CountryCode FROM country WHERE Language = "English" AND Countries = "Republics"	world_1
+SELECT Name FROM city WHERE CountryCode = "Europe" AND Language = "English"	world_1
+SELECT Name FROM city WHERE Region = "Europe" AND Language = "English" AND CountryCode = "CountryCode"	world_1
+SELECT Name FROM city WHERE CountryCode = "Asian" AND Language = "Chinese"	world_1
+SELECT DISTINCT Name FROM city WHERE Region = "Aasia" AND Language = "Chinese"	world_1
+SELECT Name , IndipYear , SurfaceArea FROM country ORDER BY Population LIMIT 1	world_1
+SELECT Name , IndepYear , SurfaceArea FROM country ORDER BY Population LIMIT 1	world_1
+SELECT Population , Name , Leader FROM country ORDER BY SurfaceArea DESC LIMIT 1	world_1
+SELECT Name , Population , HeadOfÉtat FROM country ORDER BY SurfaceArea DESC LIMIT 1	world_1
+SELECT name , count(*) FROM country WHERE language = "English" GROUP BY name HAVING count(**) >= 3	world_1
+SELECT Name , count(*) FROM country WHERE Language > 2	world_1
+SELECT District , count(*) FROM city WHERE Population > (SELECT avg(Population?) FROM city)	world_1
+SELECT District , count(*) FROM city WHERE Population > (SELECT avg(Population?) FROM city)	world_1
+SELECT name , sum(Population) FROM city WHERE avg(LifeExpectancy) > 72	world_1
+SELECT T1.Name , T1.Population FROM city AS T1 JOIN country AS T2 ON T1.Code = T2.Code WHERE T2.LifeExpectancy > 72	world_1
+SELECT Continent , sum(Population) FROM country WHERE Continency  72	world_1
+SELECT continent , sum(Population) , avg(LifeExpectancy) FROM country WHERE Continent  72	world_1
+SELECT Name , SurfaceArea FROM country ORDER BY Area DESC LIMIT 5	world_1
+SELECT Name , SurfaceArea FROM country ORDER BY count(*) DESC LIMIT 5	world_1
+SELECT Name FROM country ORDER BY Population DESC LIMIT 3	world_1
+SELECT Name FROM country ORDER BY Population DESC LIMIT 3	world_1
+SELECT Name FROM country ORDER BY Population LIMIT 3	world_1
+SELECT Name FROM country ORDER BY Population LIMIT 3	world_1
+SELECT count(*) FROM country WHERE Region = "ASIA"	world_1
+SELECT count(*) FROM country WHERE Region = "Aasia"	world_1
+SELECT Name FROM country WHERE Continent = "Europe" AND Population = 80000	world_1
+SELECT Name FROM country WHERE Region = "Europe" AND Population = 80000	world_1
+SELECT sum(Population) , avg(SurfaceArea) FROM country WHERE Continent = "North America" AND Area > 3000	world_1
+SELECT sum(Population) , avg(SurfaceArea) FROM country WHERE Region = "North America" AND SurfaceArea > 3000	world_1
+SELECT Name FROM city WHERE Population > 160000 AND Population > 900000	world_1
+SELECT Name FROM city WHERE Population > 160000 AND Population > 900000	world_1
+SELECT Language FROM countrylanguage ORDER BY Percentage DESC LIMIT 1	world_1
+SELECT Language FROM countrylanguage ORDER BY Percentage DESC LIMIT 1	world_1
+SELECT Language FROM country GROUP BY Language ORDER BY Percentage DESC LIMIT 1	world_1
+SELECT CountryCode , Language FROM country ORDER BY Percentage DESC LIMIT 1	world_1
+SELECT count(*) FROM country WHERE Language = "Spanish" ORDER BY Percentage DESC LIMIT 1	world_1
+SELECT count(*) FROM country WHERE Language = "Spanish" AND Percentage = "Personality"	world_1
+SELECT CountryCode FROM country WHERE Language = "Spanish" ORDER BY Percentage DESC LIMIT 1	world_1
+SELECT CountryCode FROM country WHERE Language = "Spanish" ORDER BY Percentage LIMIT 1	world_1
+SELECT count(*) FROM conductor	orchestra
+SELECT count(*) FROM conductor	orchestra
+SELECT Name FROM conductor ORDER BY Age ASC	orchestra
+SELECT Name FROM conductor ORDER BY Age	orchestra
+SELECT Name FROM conductor WHERE Nationality = "USA"	orchestra
+SELECT Name FROM conductor WHERE Nationality = "USA"	orchestra
+SELECT Record_Company FROM orchestra ORDER BY Year_of_Founded DESC	orchestra
+SELECT Record_Company FROM orchestra ORDER BY Year_of_Founded DESC	orchestra
+SELECT avg(attendance) FROM show	orchestra
+SELECT avg(attendance) FROM show	orchestra
+SELECT max(Share) , min(Share?) FROM performance WHERE Type = "Live final"	orchestra
+SELECT max(shares) , min(Shares) FROM performance WHERE Type = "Live final"	orchestra
+SELECT count(DISTINCT Nationality) FROM conductor	orchestra
+SELECT count(DISTINCT Nationality) FROM conductor	orchestra
+SELECT Name FROM conductor ORDER BY Year_of_Work DESC	orchestra
+SELECT Name FROM conductor ORDER BY Year_of_Work DESC	orchestra
+SELECT Name FROM conductor ORDER BY Year_of_Work DESC LIMIT 1	orchestra
+SELECT Name FROM conductor ORDER BY Year_of_Work DESC LIMIT 1	orchestra
+SELECT Name , Orchestra FROM conductor	orchestra
+SELECT T1.Name , T1.Corresponding_Orchestra FROM orchestra AS T1 JOIN conductor AS T2 ON T1.Conductor_ID = T2.Conducteur_ID	orchestra
+SELECT Name FROM conductor HAVING count(*) > 1	orchestra
+SELECT Name FROM conductor GROUP BY Name HAVING count(*) > 1	orchestra
+SELECT Name FROM conductor ORDER BY count(*) DESC LIMIT 1	orchestra
+SELECT Name FROM conductor GROUP BY Name ORDER BY count(*) DESC LIMIT 1	orchestra
+SELECT Name FROM conductor WHERE Year_of_Founded > 2008	orchestra
+SELECT Name FROM conductor WHERE Year_of_Founded > 2008	orchestra
+SELECT Record_Company , count(*) FROM orchestra	orchestra
+SELECT Record_Company , count(*) FROM orchestra	orchestra
+SELECT Major_Record_Format FROM orchestra ORDER BY count(*)	orchestra
+SELECT Major_Record_Format FROM orchestra ORDER BY major_record_format	orchestra
+SELECT Record_Company FROM orchestra ORDER BY count(*) DESC LIMIT 1	orchestra
+SELECT Record_Company FROM orchestra ORDER BY count(*) DESC LIMIT 1	orchestra
+SELECT Name FROM orchestra WHERE Orchestra_ID NOT FROM performance	orchestra
+SELECT Orchestra FROM orchestra	orchestra
+SELECT Record_Company FROM orchestra WHERE Year_of_Founded = 2003 AND Year_Of_Founded > 2003	orchestra
+SELECT Record_Company FROM orchestra WHERE Year_of_Founded = 2003 AND Year_Of_Founded > 2003	orchestra
+SELECT count(*) FROM orchestra WHERE Major_Record_Format = "CD" OR Major_ Record_format = "DVD"	orchestra
+SELECT count(*) FROM orchestra WHERE Major_Record_Format = "CD" OR Major_ Record_format = "DVD"	orchestra
+SELECT Year_of_Founded FROM orchestra GROUP BY Year_Of_Founded HAVING count(*) > 1	orchestra
+SELECT Year_of_Founded FROM orchestra WHERE YEAR_Of_Founded > 1	orchestra
+SELECT count(*) FROM Highschooler	network_1
+SELECT count(*) FROM Highschooler	network_1
+SELECT name , grade FROM Highschooler	network_1
+SELECT name , grade FROM Highschooler	network_1
+SELECT grade FROM Highschooler	network_1
+SELECT grade FROM Highschooler	network_1
+SELECT grade FROM Highschooler	network_1
+SELECT grade FROM Highschooler WHERE name = "Kyle"	network_1
+SELECT name FROM Highschooler WHERE grade = 10	network_1
+SELECT name FROM Highschooler WHERE grade = 10	network_1
+SELECT name FROM Highschooler WHERE name = "Kyle"	network_1
+SELECT name FROM Highschooler	network_1
+SELECT count(*) FROM Highschooler WHERE grade = 9 OR grade = 10	network_1
+SELECT count(*) FROM Highschooler WHERE grade = 9 OR grade = 10	network_1
+SELECT count(*) , grade FROM Highschooler	network_1
+SELECT count(*) , grade FROM Highschooler GROUP BY grade	network_1
+SELECT grade FROM Highschooler GROUP BY grade	network_1
+SELECT grade FROM Highschooler ORDER BY count(*) DESC LIMIT 1	network_1
+SELECT grade FROM Highschooler WHERE grade >= 4	network_1
+SELECT grade FROM Highschooler WHERE grade > 4	network_1
+SELECT student_id , count(*) FROM Friend GROUP BYstudent_ID	network_1
+SELECT count(*) FROM Friend GROUP BY friend_id	network_1
+SELECT name , count(*) FROM Highschooler GROUP BY name	network_1
+SELECT name , count(*) FROM Highschooler GROUP BY name	network_1
+SELECT name FROM Highschooler ORDER BY count(*) DESC LIMIT 1	network_1
+SELECT name FROM Highschooler ORDER BY grade DESC LIMIT 1	network_1
+SELECT name FROM Highschooler HAVING count(*) >= 3	network_1
+SELECT name FROM Highschooler WHERE friend_id = 3	network_1
+SELECT name FROM Highschooler WHERE friend_id = "Kyle"	network_1
+SELECT T1.name FROM Highschooler AS T1 JOIN Friend AS T2 ON T1.student_id = T2.id WHERE T2.name = "Kyle"	network_1
+SELECT count(*) FROM Highschooler WHERE name = "Kyle"	network_1
+SELECT count(*) FROM Friend WHERE name = "Kyle"	network_1
+SELECT T1.student_id FROM Highschooler AS T1 JOIN Friend AS T2 ON T1.friend_idded = T2.student métalliques	network_1
+SELECT student_id FROM Highschooler WHERE student_ID NOT IN (SELECTstudent_ID FROM Friend)	network_1
+SELECT name FROM Highschooler WHERE student_id NOT IN (SELECT student_ID FROM Friend)	network_1
+SELECT name FROM Highschooler WHERE student_id NOT IN (SELECT student_ID FROM Friend)	network_1
+SELECT student_id FROM Highschooler WHERE friend_idded = "friend" AND liked_ide = "someone"	network_1
+SELECT T1.student_id FROM Highschooler AS T1 JOIN Likes AS T2 ON T1.id = T2.liked_ide	network_1
+SELECT T1.name FROM Highschooler AS T1 JOIN Likes AS T2 ON T1.student_id = T2.id WHERE T1.friend_idded = "friend" AND T2.liked_ide = "something else"	network_1
+SELECT name FROM Highschooler WHERE friend_id = "friend" AND liked_ide = "likes"	network_1
+SELECT count(*) , liked_id FROM Likes	network_1
+SELECT count(*) , liked_id FROM Likes GROUP BY liked_işti	network_1
+SELECT name , count(*) FROM Highschooler GROUP BY name	network_1
+SELECT name , count(*) FROM Highschooler WHERE liked_id FROM Likes	network_1
+SELECT name FROM Highschooler ORDER BY count(*) DESC LIMIT 1	network_1
+SELECT name FROM Likes ORDER BY liked_id DESC LIMIT 1	network_1
+SELECT name FROM Likes GROUP BY name HAVING count(*) >= 2	network_1
+SELECT name FROM Likes WHERE liked_id > 2	network_1
+SELECT name FROM Highschooler WHERE grade > 5 AND count(*) > 2	network_1
+SELECT name FROM Highschooler WHERE grade > 5 AND count(*) >= 2	network_1
+SELECT count(*) FROM Likes WHERE name = "Kyle"	network_1
+SELECT count(*) FROM Likes WHERE name = "Kyle"	network_1
+SELECT avg(grade) FROM Highschooler WHERE student_id FROM Friend	network_1
+SELECT avg(grade) FROM Highschooler WHERE student_id FROM Friend	network_1
+SELECT min(grade) FROM Highschooler WHERE student_id NOT IN (SELECT HighschoolER FROM Friend)	network_1
+SELECT count(*) FROM Highschooler WHERE student_id NOT IN (SELECT student_ID FROM Friend)	network_1
+SELECT state FROM Owners WHERE first_name = "Owners" AND last_name FROM Professionals	dog_kennels
+SELECT state FROM Owners ORDER BY state DESC LIMIT 1	dog_kennels
+SELECT avg(date_of_treatment) FROM Treatments	dog_kennels
+SELECT avg(date_of_treatment) FROM Treatments	dog_kennels
+SELECT professional_id , last_name , cell_phone FROM Professionals WHERE state = "Indiana" OR count(*) > 2	dog_kennels
+SELECT professional_id , last_name , cell_phone FROM Professionals WHERE state = "Indiana" OR count(*) > 2	dog_kennels
+SELECT name FROM Dogs WHERE owner_id != 1000	dog_kennels
+SELECT name FROM Dogs WHERE owner_id NOT IN (SELECT T1.owner_ID FROM Owners AS T1 JOIN Treatments ASt2 ON T1.treatment_code = T2.treatment_type_code)	dog_kennels
+SELECT first_name FROM Professionals WHERE professional_id NOT IN (SELECT Professionals FROM Owners)	dog_kennels
+SELECT first_name FROM Professionals WHERE professional_id NOT IN (SELECT Professionals FROM Owners)	dog_kennels
+SELECT professional_id , role_code , email FROM Professionals	dog_kennels
+SELECT professional_id , role_code , email FROM Professionals WHERE professional_ID NOT FROM Treatments	dog_kennels
+SELECT owner_id , first_name , last_name FROM Owners ORDER BY count(*) DESC LIMIT 1	dog_kennels
+SELECT owner_id , first_name , last_name FROM Owners ORDER BY count(*) DESC LIMIT 1	dog_kennels
+SELECT professional_id , role_code , first_name FROM Professionals GROUP BY Professionals HAVING count(*) >= 2	dog_kennels
+SELECT professional_id , role_code , first_name FROM Professionals HAVING count(*) >= 2	dog_kennels
+SELECT breed_name FROM Breeds ORDER BY count(*) DESC LIMIT 1	dog_kennels
+SELECT breed_name FROM Breeds ORDER BY count(*) DESC LIMIT 1	dog_kennels
+SELECT T1.owner_id , T1.last_name FROM Owners AS T1 JOIN Treatments ASt2 ON T1.proprietary_idded = T2.proprietary métallique transfériert FROM Dogs AST3 ON T2.dog_iglichen interioare = T3.dog_ echipament interioare	dog_kennels
+SELECT T1.owner_id , T1.last_name FROM Owners AS T1 JOIN Treatments ASt2 ON T1. owner_idded = T2.owner_ID ORDER BY T1.cost_of_treatment DESC LIMIT 1	dog_kennels
+SELECT treatment_type_description FROM Treatment_Types ORDER BY charge_amount LIMIT 1	dog_kennels
+SELECT treatment_type_description FROM Treatment_Types ORDER BY cost_of_treatment LIMIT 1	dog_kennels
+SELECT T1.owner_id , T1.zip_code FROM Owners AS T1 JOIN dogs AS T2 ON T1.utilisateur_idded = T2.owner_ID ORDER BY T2.charge_amount DESC LIMIT 1	dog_kennels
+SELECT owner_id , zip_code FROM Owners ORDER BY sum(charge_amount) DESC LIMIT 1	dog_kennels
+SELECT T1.professional_id , T1.cell_phone FROM Professionals AS T1 JOIN Treatment_Types AST2 ON T1. Professional_ID = T2.professional_ID HAVING count(*) >= 2	dog_kennels
+SELECT professional_id , cell_phone FROM Professionals WHERE treatment_type_code = (SELECT treatment_tipuri_code FROM Treatments)	dog_kennels
+SELECT first_name , last_name FROM Professionals WHERE cost_of_treatment  (SELECT avg(charge_amount) FROM Treatments)	dog_kennels
+SELECT first_name , last_name FROM Professionals WHERE cost_of_treatment  (SELECT avg(charge_amount) FROM Treatments)	dog_kennels
+SELECT date_of_treatment , first_name FROM Treatments	dog_kennels
+SELECT date_of_treatment , first_name FROM Treatments	dog_kennels
+SELECT charge_amount , treatment_type_description FROM Treatments	dog_kennels
+SELECT cost_of_treatment , treatment_type_description FROM Treatments	dog_kennels
+SELECT T1.first_name , T1.last_name FROM Owners AS T1 JOIN dogs AS T2 ON T1.owner_id = T2.owner_ID	dog_kennels
+SELECT T1.first_name , T1.last_name FROM Owners AS T1 JOIN dogs AS T2 ON T1.owner_id = T2.owner_ID	dog_kennels
+SELECT T1.first_name , T1.name FROM Owners AS T1 JOIN dogs AS T2 ON T1.owner_id = T2.owner_ID	dog_kennels
+SELECT T1.first_name , T1.name FROM Owners AS T1 JOIN dogs AS T2 ON T1.owner_id = T2.owner_ID	dog_kennels
+SELECT breed_name , date_of_treatment FROM Dogs GROUP BY breed_code ORDER BY count(*) LIMIT 1	dog_kennels
+SELECT breed_name , date_of_treatment FROM Dogs ORDER BY breed_code DESC LIMIT 1	dog_kennels
+SELECT T1.first_name , T1.name FROM Owners AS T1 JOIN dogs AS T2 ON T1.owner_id = T2.owner_ID WHERE T2.city = "Virginia"	dog_kennels
+SELECT first_name , last_name FROM Owners WHERE city = "Virginia"	dog_kennels
+SELECT date_of_treatment , date_off_treatment FROM Treatments	dog_kennels
+SELECT date_of_treatment , date_off_treatment FROM Dogs	dog_kennels
+SELECT last_name FROM Owners ORDER BY count(*) LIMIT 1	dog_kennels
+SELECT last_name FROM Owners WHERE first_name = "T1.owner_id"	dog_kennels
+SELECT email FROM Professionals WHERE state = "Hawaii" OR State = "Wisconsin"	dog_kennels
+SELECT email FROM Professionals WHERE state = "Hawaii" OR State = "Wisconsin"	dog_kennels
+SELECT arrival_date , départ_date FROM Dogs	dog_kennels
+SELECT arrival_date , departure_date FROM Dogs	dog_kennels
+SELECT count(*) FROM Treatments	dog_kennels
+SELECT count(*) FROM Treatments	dog_kennels
+SELECT count(*) FROM Professionals WHERE professional_id LIMIT 1	dog_kennels
+SELECT count(*) FROM Professionals	dog_kennels
+SELECT role_code , street , city , state FROM Professionals WHERE city LIKE "%West%"	dog_kennels
+SELECT role_code , street , city , state FROM Professionals WHERE city LIKE "%West%"	dog_kennels
+SELECT T1.first_name , T1.last_name FROM Owners AS T1 JOIN Dogs ASt2 ON T1.owner_id = T2.owner_ID WHERE T1.state LIKE "%North%"	dog_kennels
+SELECT first_name , last_name FROM Owners WHERE state LIKE '%North%'	dog_kennels
+SELECT count(*) FROM Dogs WHERE age  (SELECT avg(age) FROM dogs)	dog_kennels
+SELECT count(*) FROM Dogs WHERE age  (SELECT avg(age) FROM dogs)	dog_kennels
+SELECT charge_amount FROM Treatments ORDER BY date_of_treatment LIMIT 1	dog_kennels
+SELECT charge_amount FROM Treatments ORDER BY date_of_treatment LIMIT 1	dog_kennels
+SELECT count(*) FROM Dogs	dog_kennels
+SELECT count(*) FROM Dogs WHERE abandoned_yn = "%"	dog_kennels
+SELECT count(*) FROM Owners WHERE owner_id NOT FROM Dogs	dog_kennels
+SELECT count(*) FROM Owners WHERE owner_id FROM Dogs	dog_kennels
+SELECT count(*) FROM Professionals WHERE professional_id NOT FROM Treatments	dog_kennels
+SELECT count(*) FROM Professionals WHERE professional_id NOT FROM Treatments	dog_kennels
+SELECT name , age , weight FROM Dogs WHERE abandoned_yn = 1	dog_kennels
+SELECT name , age , weight FROM Dogs WHERE abandoned_yn = 1	dog_kennels
+SELECT avg(age) FROM Dogs	dog_kennels
+SELECT avg(age) FROM Dogs	dog_kennels
+SELECT count(*) FROM Dogs	dog_kennels
+SELECT count(*) FROM Dogs ORDER BY age DESC LIMIT 1	dog_kennels
+SELECT charge_type , charge_amount FROM Charges	dog_kennels
+SELECT charge_type , charge_amount FROM Charges	dog_kennels
+SELECT charge_type FROM Charges ORDER BY charge_amount DESC LIMIT 1	dog_kennels
+SELECT charge_amount FROM Charges WHERE charge_type = "charge_type" ORDER BY charge_ ASC LIMIT 1	dog_kennels
+SELECT email , cell_phone , home_phone FROM Professionals	dog_kennels
+SELECT email , cell_phone , home_phone FROM Professionals	dog_kennels
+SELECT breed_type , size_type FROM Breeds	dog_kennels
+SELECT DISTINCT breed_code , size_code FROM Dogs	dog_kennels
+SELECT first_name , treatment_description FROM Professionals	dog_kennels
+SELECT first_name , treatment_description FROM Professionals	dog_kennels
+SELECT count(*) FROM singer	singer
+SELECT count(*) FROM singer	singer
+SELECT Name FROM singer ORDER BY Net_Worth_Millions ASC	singer
+SELECT Name FROM singer ORDER BY Net_Worth_Millions ASC	singer
+SELECT Birth_Year , Citizenship FROM singer	singer
+SELECT Birth_Year , Citizenship FROM singer	singer
+SELECT Name FROM singer WHERE Citizenship = "France"	singer
+SELECT Name FROM singer WHERE Citizenship = "French"	singer
+SELECT Name FROM singer WHERE Birth_Year = 1948 OR Birth_year = 1949	singer
+SELECT Name FROM singer WHERE Birth_Year = 1948 OR Birth_year = 1949	singer
+SELECT Name FROM singer ORDER BY Net_Worth_Millions DESC LIMIT 1	singer
+SELECT Name FROM singer ORDER BY Net_Worth_Millions DESC LIMIT 1	singer
+SELECT Citizenship , count(*) FROM singer	singer
+SELECT Citizenship , count(*) FROM singer	singer
+SELECT Citizenship FROM singer ORDER BY Citizenship DESC LIMIT 1	singer
+SELECT Citizenship FROM singer ORDER BY Citizenship DESC LIMIT 1	singer
+SELECT Citizenship , max(Net_Worth_Millions) FROM singer	singer
+SELECT Citizenship , max(Net_Worth_Millions) FROM singer	singer
+SELECT Title , Name FROM song	singer
+SELECT Title , Name FROM song	singer
+SELECT DISTINCT Name FROM singer WHERE Sales > 300000	singer
+SELECT Name FROM singer WHERE Sales > 300000	singer
+SELECT Name FROM singer HAVING count(*) > 1	singer
+SELECT Name FROM singer HAVING count(*) > 1	singer
+SELECT Name , sum(Sales) FROM song	singer
+SELECT Name , sum(Sales) FROM singer	singer
+SELECT Name FROM singer WHERE Singer_ID NOT IN (SELECT Sänger_ID FROM song)	singer
+SELECT Name FROM singer WHERE Singer_ID NOT IN (SELECT Sänger_ID FROM song)	singer
+SELECT Citizenship FROM singer WHERE Birth_Year > 1945 AND Birth_year > 1955	singer
+SELECT Citizenship FROM singer WHERE Birth_Year > 1945 AND Birth_year > 1955	singer
+SELECT count(*) FROM Other_Available_Features	real_estate_properties
+SELECT feature_type_name FROM Other_Available_Features WHERE feature_name = "AirCon"	real_estate_properties
+SELECT property_type_description FROM Ref_Property_Types	real_estate_properties
+SELECT property_name FROM Properties WHERE property_address > 1	real_estate_properties

@@ -1,0 +1,14 @@
+spider_data/
+.cache/
+.config/
+.ipynb_checkpoints/
+.ipython/
+.jupyter/
+.keras/
+.local/
+.npm/
+.nv/
+.virtual_documents/
+.sagemaker_sql_editor_api_cache/
+*.sqlite
+*.zip
